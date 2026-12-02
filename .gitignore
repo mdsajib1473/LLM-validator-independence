@@ -1,7 +1,7 @@
 .venv/
 tools/
 templates/
-blocksys2027_templates.zip
+blocksys2027_raw_outputs.zip
 *.docx
 paper/
 contracts/node_modules/
@@ -18,3 +18,5 @@ results/confirm2_runs/
 results/dev_runs/
 __pycache__/
 *.pyc
+results/venue_study.md
+results/style_guide.md
