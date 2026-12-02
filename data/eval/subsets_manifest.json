@@ -1,0 +1,44 @@
+{
+ "seed": 2027,
+ "n": 1000,
+ "labels": [
+  "entailment",
+  "neutral",
+  "contradiction"
+ ],
+ "tasks": {
+  "mnli_en": {
+   "source_rows": 9815,
+   "file": "data\\eval\\mnli_en.jsonl",
+   "sha256": "a92b2ba83d38472884edf1c2846f0dacf6f6729a3f8d6c7834169292d0a20ed4",
+   "label_counts": {
+    "entailment": 334,
+    "neutral": 333,
+    "contradiction": 333
+   },
+   "majority_baseline": 0.334
+  },
+  "snli_en": {
+   "source_rows": 9824,
+   "file": "data\\eval\\snli_en.jsonl",
+   "sha256": "ea9af867f1fc96f76c76c9a3f3336bdbf24643ee45f41abc1490517bfebe35e0",
+   "label_counts": {
+    "entailment": 334,
+    "neutral": 333,
+    "contradiction": 333
+   },
+   "majority_baseline": 0.334
+  },
+  "xnli_bn": {
+   "source_rows": 4895,
+   "file": "data\\eval\\xnli_bn.jsonl",
+   "sha256": "094965bbfc980b301521164c632c04bd6d3237f062e50da594efafd2af332410",
+   "label_counts": {
+    "contradiction": 333,
+    "entailment": 334,
+    "neutral": 333
+   },
+   "majority_baseline": 0.334
+  }
+ }
+}

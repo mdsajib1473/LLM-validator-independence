@@ -1,0 +1,16 @@
+0.00.136.217 I srv  llama_server: initializing ...
+0.00.136.228 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.136.411 I srv  init_listene: The UI is disabled
+0.00.136.414 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.136.504 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.139.730 I srv    load_model: loading model 'C:\Users\ADMIN\.ollama\models\blobs\sha256-13576eb6dd8d9d04b4da04d015ff343968628d3c2984195569d9d3585651d4f1'
+0.00.318.483 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.961.904 I cmn          init: llama threadpool init, n_threads = 8
+0.06.274.395 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 2048, kv_unified = 'true'
+0.06.287.486 I srv  server_run_i: model loaded
+0.06.287.578 I srv  server_on_li: listening on http://127.0.0.1:8092
+0.06.636.931 W common_chat_input_tokenize: token pieces do not match the text, parsing without token ids
+0.06.637.944 W common_chat_input_tokenize: token pieces do not match the text, parsing without token ids
+0.06.638.622 W common_chat_input_tokenize: token pieces do not match the text, parsing without token ids
+0.06.639.283 W common_chat_input_tokenize: token pieces do not match the text, parsing without token ids
+0.06.639.965 W common_chat_input_tokenize: token pieces do not match the text, parsing without token ids

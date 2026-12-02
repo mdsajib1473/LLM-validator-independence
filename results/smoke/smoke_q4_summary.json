@@ -1,0 +1,489 @@
+[
+ {
+  "model": "qwen2.5-7b-q4",
+  "task": "mnli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.8,
+   "acc_wilson_low": 0.67,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.0928,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.8,
+   "acc_wilson_low": 0.67,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1057,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 0,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "qwen2.5-7b-q4",
+  "task": "snli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.8,
+   "acc_wilson_low": 0.67,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.0802,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.78,
+   "acc_wilson_low": 0.648,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.0893,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.02,
+  "flipped_items": [
+   "snli_en-0015"
+  ],
+  "raw_output_diff": 1,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "qwen2.5-7b-q4",
+  "task": "xnli_bn",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.42,
+   "acc_wilson_low": 0.294,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1505,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.42,
+   "acc_wilson_low": 0.294,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1624,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 0,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "qwen2.5-14b-q4",
+  "task": "mnli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.82,
+   "acc_wilson_low": 0.692,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1904,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.82,
+   "acc_wilson_low": 0.692,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.2021,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 5,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "qwen2.5-14b-q4",
+  "task": "snli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.96,
+   "acc_wilson_low": 0.865,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.152,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.96,
+   "acc_wilson_low": 0.865,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.161,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 0,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "qwen2.5-14b-q4",
+  "task": "xnli_bn",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.66,
+   "acc_wilson_low": 0.522,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.3642,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.66,
+   "acc_wilson_low": 0.522,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.3678,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 4,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "llama3.1-8b-q4",
+  "task": "mnli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.4,
+   "acc_wilson_low": 0.276,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1192,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.4,
+   "acc_wilson_low": 0.276,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.135,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.04,
+  "flipped_items": [
+   "mnli_en-0001",
+   "mnli_en-0030"
+  ],
+  "raw_output_diff": 4,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "llama3.1-8b-q4",
+  "task": "snli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.46,
+   "acc_wilson_low": 0.33,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1032,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.5,
+   "acc_wilson_low": 0.366,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1168,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.04,
+  "flipped_items": [
+   "snli_en-0039",
+   "snli_en-0049"
+  ],
+  "raw_output_diff": 5,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "llama3.1-8b-q4",
+  "task": "xnli_bn",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.36,
+   "acc_wilson_low": 0.241,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1987,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.36,
+   "acc_wilson_low": 0.241,
+   "parse_fail_rate": 0.04,
+   "sec_per_item": 0.2131,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.06,
+  "flipped_items": [
+   "xnli_bn-0020",
+   "xnli_bn-0036",
+   "xnli_bn-0046"
+  ],
+  "raw_output_diff": 11,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "gemma4-e4b-q4",
+  "task": "mnli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.66,
+   "acc_wilson_low": 0.522,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.0904,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.68,
+   "acc_wilson_low": 0.542,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1421,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.02,
+  "flipped_items": [
+   "mnli_en-0004"
+  ],
+  "raw_output_diff": 1,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "gemma4-e4b-q4",
+  "task": "snli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.7,
+   "acc_wilson_low": 0.562,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.0763,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.7,
+   "acc_wilson_low": 0.562,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1124,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 0,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "gemma4-e4b-q4",
+  "task": "xnli_bn",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.6,
+   "acc_wilson_low": 0.462,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.0854,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.62,
+   "acc_wilson_low": 0.482,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1214,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.02,
+  "flipped_items": [
+   "xnli_bn-0029"
+  ],
+  "raw_output_diff": 1,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "mistral-7b-q4",
+  "task": "mnli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.62,
+   "acc_wilson_low": 0.482,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1314,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.62,
+   "acc_wilson_low": 0.482,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1418,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.0,
+  "flipped_items": [],
+  "raw_output_diff": 1,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "mistral-7b-q4",
+  "task": "snli_en",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.74,
+   "acc_wilson_low": 0.604,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.116,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.78,
+   "acc_wilson_low": 0.648,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.1299,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": false
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.04,
+  "flipped_items": [
+   "snli_en-0006",
+   "snli_en-0024"
+  ],
+  "raw_output_diff": 2,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ },
+ {
+  "model": "mistral-7b-q4",
+  "task": "xnli_bn",
+  "majority_baseline": 0.334,
+  "llamacpp": {
+   "n": 50,
+   "acc": 0.26,
+   "acc_wilson_low": 0.159,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.2024,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "ollama": {
+   "n": 50,
+   "acc": 0.3,
+   "acc_wilson_low": 0.191,
+   "parse_fail_rate": 0.0,
+   "sec_per_item": 0.2132,
+   "thinking_rows": 0,
+   "errors": 0,
+   "below_or_near_baseline": true
+  },
+  "n_paired": 50,
+  "label_flip_rate": 0.04,
+  "flipped_items": [
+   "xnli_bn-0000",
+   "xnli_bn-0014"
+  ],
+  "raw_output_diff": 3,
+  "prompt_token_mismatch": 0,
+  "cached_token_mismatch": 0
+ }
+]

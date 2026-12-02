@@ -1,0 +1,4 @@
+qwen2.5-7b-q8__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.749
+llama3.1-8b-q8__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=1 acc=0.560
+gemma4-e4b-q8__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.613
+mistral-7b-q8__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.458

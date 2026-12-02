@@ -1,0 +1,49 @@
+type,f,task,n_range_with_data,safe_n,safe_q,emp_wrong_accept,wrong_accept_ci,emp_no_quorum,no_quorum_ci,statement,lowest_wa_with_nq_ok,lowest_nq_with_wa_ok
+replicas,0,mnli_en,3 to 9,,,,,,,none up to n = 9,"(8, 8): WA 0.2946, NQ 0.0374",none
+replicas,0,snli_en,3 to 9,,,,,,,none up to n = 9,"(8, 8): WA 0.2721, NQ 0.0369",none
+replicas,0,xnli_bn,3 to 9,,,,,,,none up to n = 9,"(8, 8): WA 0.4208, NQ 0.0617",none
+replicas,1,mnli_en,3 to 9,,,,,,,none up to n = 9,"(9, 8): WA 0.3057, NQ 0.0263",none
+replicas,1,snli_en,3 to 9,,,,,,,none up to n = 9,"(9, 8): WA 0.2849, NQ 0.0242",none
+replicas,1,xnli_bn,3 to 9,,,,,,,none up to n = 9,"(9, 8): WA 0.4374, NQ 0.0451",none
+replicas,2,mnli_en,5 to 9,,,,,,,none up to n = 9,"(9, 7): WA 0.3118, NQ 0.0180",none
+replicas,2,snli_en,5 to 9,,,,,,,none up to n = 9,"(9, 7): WA 0.2925, NQ 0.0165",none
+replicas,2,xnli_bn,5 to 9,,,,,,,none up to n = 9,"(8, 6): WA 0.4438, NQ 0.0307",none
+replicas,3,mnli_en,7 to 9,,,,,,,none up to n = 9,"(9, 6): WA 0.3164, NQ 0.0139",none
+replicas,3,snli_en,7 to 9,,,,,,,none up to n = 9,"(9, 6): WA 0.3004, NQ 0.0130",none
+replicas,3,xnli_bn,7 to 9,,,,,,,none up to n = 9,"(9, 6): WA 0.4457, NQ 0.0288",none
+same_family,0,mnli_en,3 to 3,,,,,,,none up to n = 9,"(3, 3): WA 0.1100, NQ 0.1910",none
+same_family,0,snli_en,3 to 3,,,,,,,none up to n = 9,"(3, 3): WA 0.1100, NQ 0.1370",none
+same_family,0,xnli_bn,3 to 3,,,,,,,none up to n = 9,"(3, 2): WA 0.4170, NQ 0.0030",none
+same_family,1,mnli_en,3 to 4,,,,,,,none up to n = 9,"(4, 3): WA 0.2200, NQ 0.0810",none
+same_family,1,snli_en,3 to 4,,,,,,,none up to n = 9,"(4, 3): WA 0.1890, NQ 0.0580",none
+same_family,1,xnli_bn,3 to 4,,,,,,,none up to n = 9,"(4, 3): WA 0.4170, NQ 0.1110",none
+same_family,2,mnli_en,5 to 5,,,,,,,none up to n = 9,"(5, 3): WA 0.3010, NQ 0.0000",none
+same_family,2,snli_en,5 to 5,,,,,,,none up to n = 9,"(5, 3): WA 0.2470, NQ 0.0000",none
+same_family,2,xnli_bn,5 to 5,,,,,,,none up to n = 9,"(5, 3): WA 0.5280, NQ 0.0000",none
+same_family,3,mnli_en,none,,,,,,,no committee of this type exists,none,none
+same_family,3,snli_en,none,,,,,,,no committee of this type exists,none,none
+same_family,3,xnli_bn,none,,,,,,,no committee of this type exists,none,none
+cross_family,0,mnli_en,3 to 5,,,,,,,none up to n = 9,"(4, 3): WA 0.1432, NQ 0.2220","(4, 4): WA 0.0479, NQ 0.6441"
+cross_family,0,snli_en,3 to 5,,,,,,,none up to n = 9,"(4, 3): WA 0.1968, NQ 0.1926",none
+cross_family,0,xnli_bn,3 to 5,,,,,,,none up to n = 9,"(5, 3): WA 0.3883, NQ 0.0987",none
+cross_family,1,mnli_en,3 to 6,,,,,,,none up to n = 9,"(6, 4): WA 0.1938, NQ 0.2453",none
+cross_family,1,snli_en,3 to 6,,,,,,,none up to n = 9,"(6, 4): WA 0.2620, NQ 0.1959",none
+cross_family,1,xnli_bn,3 to 6,,,,,,,none up to n = 9,"(6, 4): WA 0.3883, NQ 0.2403",none
+cross_family,2,mnli_en,5 to 7,,,,,,,none up to n = 9,"(7, 4): WA 0.3979, NQ 0.0413",none
+cross_family,2,snli_en,5 to 7,,,,,,,none up to n = 9,"(7, 4): WA 0.4407, NQ 0.0173",none
+cross_family,2,xnli_bn,5 to 7,,,,,,,none up to n = 9,"(6, 4): WA 0.5032, NQ 0.2417",none
+cross_family,3,mnli_en,7 to 8,,,,,,,none up to n = 9,"(7, 4): WA 0.6921, NQ 0.0000",none
+cross_family,3,snli_en,7 to 8,,,,,,,none up to n = 9,"(7, 4): WA 0.6944, NQ 0.0000",none
+cross_family,3,xnli_bn,7 to 8,,,,,,,none up to n = 9,"(8, 5): WA 0.5630, NQ 0.2123",none
+mixed,0,mnli_en,3 to 9,,,,,,,none up to n = 9,"(7, 5): WA 0.1306, NQ 0.2490","(5, 5): WA 0.0490, NQ 0.6428"
+mixed,0,snli_en,3 to 9,,,,,,,none up to n = 9,"(7, 5): WA 0.1782, NQ 0.2090","(8, 8): WA 0.0460, NQ 0.7522"
+mixed,0,xnli_bn,3 to 9,,,,,,,none up to n = 9,"(9, 6): WA 0.3416, NQ 0.2134",none
+mixed,1,mnli_en,4 to 9,,,,,,,none up to n = 9,"(8, 5): WA 0.2105, NQ 0.1691",none
+mixed,1,snli_en,4 to 9,,,,,,,none up to n = 9,"(9, 6): WA 0.2178, NQ 0.2195",none
+mixed,1,xnli_bn,4 to 9,,,,,,,none up to n = 9,"(9, 6): WA 0.3760, NQ 0.2307",none
+mixed,2,mnli_en,5 to 9,,,,,,,none up to n = 9,"(8, 5): WA 0.2846, NQ 0.2287",none
+mixed,2,snli_en,5 to 9,,,,,,,none up to n = 9,"(8, 5): WA 0.3220, NQ 0.1974",none
+mixed,2,xnli_bn,5 to 9,,,,,,,none up to n = 9,"(8, 5): WA 0.4846, NQ 0.1599",none
+mixed,3,mnli_en,7 to 9,,,,,,,none up to n = 9,"(9, 5): WA 0.4761, NQ 0.0372",none
+mixed,3,snli_en,7 to 9,,,,,,,none up to n = 9,"(9, 5): WA 0.5045, NQ 0.0150",none
+mixed,3,xnli_bn,7 to 9,,,,,,,none up to n = 9,"(8, 5): WA 0.5664, NQ 0.1791",none

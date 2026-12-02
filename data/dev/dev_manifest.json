@@ -1,0 +1,37 @@
+{
+ "seed": 2027,
+ "n": 150,
+ "purpose": "prompt format selection only, disjoint from data/eval",
+ "tasks": {
+  "mnli_en": {
+   "source_rows": 9832,
+   "removed_overlap_with_eval": 0,
+   "label_counts": {
+    "contradiction": 50,
+    "entailment": 50,
+    "neutral": 50
+   },
+   "sha256": "1524360c60d7cea85a00825208f9e50eca1d31494aa6d7f5af51ed2537d9b034"
+  },
+  "snli_en": {
+   "source_rows": 9842,
+   "removed_overlap_with_eval": 0,
+   "label_counts": {
+    "entailment": 50,
+    "neutral": 50,
+    "contradiction": 50
+   },
+   "sha256": "12dc4a739e2ce70ac30b0266bfcd3f777db298a97755be2fabf8b565bbdda380"
+  },
+  "xnli_bn": {
+   "source_rows": 2419,
+   "removed_overlap_with_eval": 0,
+   "label_counts": {
+    "entailment": 50,
+    "contradiction": 50,
+    "neutral": 50
+   },
+   "sha256": "b44b69e6d895d66cd23dbc03fd4dc8b69cdc8b38c6556652fcd1b8c20e79a32c"
+  }
+ }
+}

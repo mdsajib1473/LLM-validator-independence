@@ -1,0 +1,149 @@
+{
+ "config_id": "llama3.1-8b-q4__llamacpp__gpu__c1x3072__r0__cache-prefix__v4__nli-itemfirst-v1-p2__grid",
+ "model": "llama3.1-8b-q4",
+ "model_info": {
+  "family": "llama3.1",
+  "size": "8B",
+  "quant": "Q4_K_M",
+  "ollama_tag": "llama3.1:8b-instruct-q4_K_M",
+  "digest": "667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29"
+ },
+ "gguf_path": "C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+ "runtime": "llamacpp",
+ "runtime_build": "b12835-dc8e7ebf5",
+ "hardware": "gpu",
+ "concurrency": 1,
+ "restart": 0,
+ "cache_mode": "prefix",
+ "cache_setting": {
+  "cache_prompt": true,
+  "cache_ram_mib": 0,
+  "cache_reuse": 0
+ },
+ "settings": {
+  "settings_version": "v4",
+  "ctx_per_slot": {
+   "1": 8192,
+   "4": 3072
+  },
+  "reference_configs": {
+   "c1x3072": "single request at the 4-slot per-slot context, so c1x3072 against c4x3072 changes only concurrency; pass --concurrency 1 --ctx-per-slot 3072"
+  },
+  "ctx_per_slot_note": "4 slots x 8192 does not fit qwen2.5-14b-q4 (8148 MiB weights + 6144 MiB KV + 258 MiB compute, 3.4 GB spilled to shared memory); 4 x 4096 needs about 11.5 GB; 4 x 3072 fits all 9 models on both runtimes with no spill",
+  "load_mode": "none",
+  "load_mode_note": "Ollama 0.40.2 disables mmap for its llama-server (load_mode = none); upstream set to the same",
+  "log_verbosity": 4,
+  "n_gpu_layers": 999,
+  "flash_attn": "on",
+  "batch": 1024,
+  "ubatch": 1024,
+  "threads": 8,
+  "kv_cache_type": "f16",
+  "fit": "off",
+  "keep": 4,
+  "seed": 42,
+  "temperature": 0.0,
+  "top_k": 1,
+  "max_tokens": 4,
+  "max_tokens_note": "replay.py takes max_tokens from the prompt format in harness/prompts.py FORMATS (letters 4, words 8)",
+  "top_logprobs": 10,
+  "top_logprobs_note": "raised from 5 to 10 on 2026-12-02 for the grid (step 1); recording only, greedy sampling is unchanged; the screen runs stored 5",
+  "default_cache_mode": "prefix",
+  "prompt_format": "letters-p2",
+  "prompt_format_note": "chosen on dev data, see config/prompt_selection.json",
+  "cache_modes": {
+   "prefix": {
+    "description": "slot prefix reuse on, host RAM prompt cache off; identical on both runtimes",
+    "llamacpp": {
+     "cache_prompt": true,
+     "cache_ram_mib": 0,
+     "cache_reuse": 0
+    },
+    "ollama": {
+     "env": {
+      "LLAMA_ARG_CACHE_RAM": 0
+     },
+     "note": "Ollama runner always sends cached prompts to its slot; host cache disabled through LLAMA_ARG_CACHE_RAM=0"
+    }
+   },
+   "off": {
+    "description": "no prompt reuse at all; side experiment",
+    "llamacpp": {
+     "cache_prompt": false,
+     "cache_ram_mib": 0,
+     "cache_reuse": 0
+    },
+    "ollama": null
+   },
+   "full": {
+    "description": "slot prefix reuse on and host RAM prompt cache at llama.cpp default 8192 MiB; side experiment",
+    "llamacpp": {
+     "cache_prompt": true,
+     "cache_ram_mib": 8192,
+     "cache_reuse": 0
+    },
+    "ollama": {
+     "env": {
+      "LLAMA_ARG_CACHE_RAM": 8192
+     }
+    }
+   }
+  },
+  "llamacpp": {
+   "port": 8091,
+   "kv_unified": false
+  },
+  "ollama": {
+   "port": 11500
+  }
+ },
+ "prompt_format": "letters-p2",
+ "prompt_version": "nli-itemfirst-v1-p2",
+ "max_tokens": 4,
+ "split": "eval",
+ "ctx_per_slot": 3072,
+ "tag": "grid",
+ "overrides": {},
+ "items_file": null,
+ "n_planned": 3000,
+ "n_resumed_from": 0,
+ "config_hash": "520e60e63c2fb02b",
+ "template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+ "bos_stripped_from_render": true,
+ "server_cmdline": [
+  "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 -c 3072 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified --load-mode none --log-verbosity 4"
+ ],
+ "server_log": "C:\\Projects\\BlockSys 2027\\results\\server_logs\\llamacpp_llama3.1-8b-q4_llama3.1-8b-q4__llamacpp__gpu__c1x3072__r0__cache-prefix__v4__nli-itemfirst-v1-p2__grid.log",
+ "ready_s": 1.559032917022705,
+ "gpu_before": {
+  "used_mib": 727,
+  "total_mib": 12288
+ },
+ "gpu_loaded": {
+  "used_mib": 5870,
+  "total_mib": 12288
+ },
+ "started": "2026-12-02T08:21:19",
+ "gpu_after": {
+  "used_mib": 5880,
+  "total_mib": 12288
+ },
+ "load_fit": {
+  "layers_offloaded": "33/33",
+  "buffers_mib": {
+   "CUDA0_model": 4403.49,
+   "CUDA_Host_model": 281.81,
+   "CUDA_Host_output": 0.49,
+   "CUDA0_KV": 384.0,
+   "CUDA0_compute": 238.03,
+   "CUDA_Host_compute": 70.04
+  },
+  "cuda0_required_mib": 5025.5,
+  "host_model_buffer_mib": 281.8,
+  "dedicated_mib": 5144,
+  "shared_mib": 434,
+  "spill_suspected": false
+ },
+ "finished": "2026-12-02T08:28:14",
+ "n_items": 3000
+}

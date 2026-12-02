@@ -1,0 +1,10 @@
+0.00.103.212 I srv  llama_server: initializing ...
+0.00.103.221 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.103.408 I srv  init_listene: The UI is disabled
+0.00.103.411 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.103.498 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.109.887 I srv    load_model: loading model 'C:\Users\ADMIN\.ollama\models\blobs\sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f'
+0.03.450.976 I cmn          init: llama threadpool init, n_threads = 8
+0.04.115.411 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 2048, kv_unified = 'true'
+0.04.146.159 I srv  server_run_i: model loaded
+0.04.146.873 I srv  server_on_li: listening on http://127.0.0.1:8092

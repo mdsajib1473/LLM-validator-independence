@@ -1,0 +1,97 @@
+fit check {'max_abs_diff_pairs': 0.0, 'max_abs_diff_wrong_labels': 0.0, 'max_abs_diff_accuracy': 0.0}
+confirm2 with_phi4 xnli_bn replicas 2 20 20:52:13
+confirm2 with_phi4 xnli_bn replicas 3 20 20:52:14
+confirm2 with_phi4 xnli_bn replicas 4 10 20:52:14
+confirm2 with_phi4 xnli_bn replicas 5 2 20:52:14
+confirm2 with_phi4 xnli_bn same_family 2 6 20:52:14
+confirm2 with_phi4 xnli_bn same_family 3 1 20:52:14
+confirm2 with_phi4 xnli_bn cross_family 2 39 20:52:15
+confirm2 with_phi4 xnli_bn cross_family 3 74 20:52:18
+confirm2 with_phi4 xnli_bn cross_family 4 68 20:52:20
+confirm2 with_phi4 xnli_bn cross_family 5 24 20:52:21
+confirm2 with_phi4 xnli_bn mixed 3 45 20:52:23
+confirm2 with_phi4 xnli_bn mixed 4 126 20:52:27
+confirm2 with_phi4 xnli_bn mixed 5 126 20:52:33
+confirm2 with_phi4 xnli_bn mixed 6 126 20:52:39
+confirm2 with_phi4 xnli_bn mixed 7 120 20:52:46
+confirm2 with_phi4 xnli_bn mixed 8 45 20:52:49
+confirm2 with_phi4 xnli_bn mixed 9 10 20:52:50
+confirm2-emp with_phi4 replicas 2
+confirm2-emp with_phi4 replicas 3
+confirm2-emp with_phi4 replicas 4
+confirm2-emp with_phi4 replicas 5
+confirm2-emp with_phi4 same_family 2
+confirm2-emp with_phi4 same_family 3
+confirm2-emp with_phi4 cross_family 2
+confirm2-emp with_phi4 cross_family 3
+confirm2-emp with_phi4 cross_family 4
+confirm2-emp with_phi4 cross_family 5
+confirm2-emp with_phi4 mixed 3
+confirm2-emp with_phi4 mixed 4
+confirm2-emp with_phi4 mixed 5
+confirm2-emp with_phi4 mixed 6
+confirm2-emp with_phi4 mixed 7
+confirm2-emp with_phi4 mixed 8
+confirm2-emp with_phi4 mixed 9
+boot with_phi4 xnli_bn
+done with_phi4 abstain 57 s
+confirm2 no_phi4 xnli_bn replicas 2 20 20:53:01
+confirm2 no_phi4 xnli_bn replicas 3 20 20:53:02
+confirm2 no_phi4 xnli_bn replicas 4 10 20:53:02
+confirm2 no_phi4 xnli_bn replicas 5 2 20:53:02
+confirm2 no_phi4 xnli_bn same_family 2 6 20:53:02
+confirm2 no_phi4 xnli_bn same_family 3 1 20:53:02
+confirm2 no_phi4 xnli_bn cross_family 2 30 20:53:03
+confirm2 no_phi4 xnli_bn cross_family 3 44 20:53:04
+confirm2 no_phi4 xnli_bn cross_family 4 24 20:53:05
+confirm2 no_phi4 xnli_bn mixed 3 39 20:53:07
+confirm2 no_phi4 xnli_bn mixed 4 102 20:53:10
+confirm2 no_phi4 xnli_bn mixed 5 126 20:53:16
+confirm2 no_phi4 xnli_bn mixed 6 84 20:53:20
+confirm2 no_phi4 xnli_bn mixed 7 36 20:53:22
+confirm2 no_phi4 xnli_bn mixed 8 9 20:53:23
+confirm2 no_phi4 xnli_bn mixed 9 1 20:53:23
+confirm2-emp no_phi4 replicas 2
+confirm2-emp no_phi4 replicas 3
+confirm2-emp no_phi4 replicas 4
+confirm2-emp no_phi4 replicas 5
+confirm2-emp no_phi4 same_family 2
+confirm2-emp no_phi4 same_family 3
+confirm2-emp no_phi4 cross_family 2
+confirm2-emp no_phi4 cross_family 3
+confirm2-emp no_phi4 cross_family 4
+confirm2-emp no_phi4 mixed 3
+confirm2-emp no_phi4 mixed 4
+confirm2-emp no_phi4 mixed 5
+confirm2-emp no_phi4 mixed 6
+confirm2-emp no_phi4 mixed 7
+confirm2-emp no_phi4 mixed 8
+confirm2-emp no_phi4 mixed 9
+boot no_phi4 xnli_bn
+done no_phi4 abstain 89 s
+confirm2 with_phi4 xnli_bn replicas 2 20 20:53:33
+confirm2 with_phi4 xnli_bn replicas 3 20 20:53:33
+confirm2 with_phi4 xnli_bn replicas 4 10 20:53:34
+confirm2 with_phi4 xnli_bn replicas 5 2 20:53:34
+confirm2 with_phi4 xnli_bn same_family 2 6 20:53:34
+confirm2 with_phi4 xnli_bn same_family 3 1 20:53:34
+confirm2 with_phi4 xnli_bn cross_family 2 39 20:53:35
+confirm2 with_phi4 xnli_bn cross_family 3 74 20:53:37
+confirm2 with_phi4 xnli_bn cross_family 4 68 20:53:40
+confirm2 with_phi4 xnli_bn cross_family 5 24 20:53:41
+confirm2 with_phi4 xnli_bn mixed 3 45 20:53:42
+confirm2 with_phi4 xnli_bn mixed 4 126 20:53:47
+confirm2 with_phi4 xnli_bn mixed 5 126 20:53:52
+confirm2 with_phi4 xnli_bn mixed 6 126 20:53:59
+confirm2 with_phi4 xnli_bn mixed 7 120 20:54:06
+confirm2 with_phi4 xnli_bn mixed 8 45 20:54:09
+confirm2 with_phi4 xnli_bn mixed 9 10 20:54:10
+done with_phi4 error 130 s
+with_phi4 parse failures as abstentions variant A: R4-bn 0.0393 (R1 0.2875 R2 0.2054 R3 0.1481 R4 0.0663) success
+with_phi4 parse failures as abstentions variant B: R4-bn 0.0402 (R1 0.2874 R2 0.2059 R3 0.1489 R4 0.0683) success
+no_phi4 parse failures as abstentions variant A: R4-bn 0.0401 (R1 0.3103 R2 0.2139 R3 0.1672 R4 0.0870) success
+no_phi4 parse failures as abstentions variant B: R4-bn 0.0412 (R1 0.3102 R2 0.2145 R3 0.1681 R4 0.0892) success
+with_phi4 parse failures as errors (secondary) variant A: R4-bn 0.0408 (R1 0.3077 R2 0.2129 R3 0.1692 R4 0.0861) success
+with_phi4 parse failures as errors (secondary) variant B: R4-bn 0.0414 (R1 0.3076 R2 0.2134 R3 0.1701 R4 0.0882) success
+overall pre-registered criterion: success
+elapsed 130 s

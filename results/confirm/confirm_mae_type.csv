@@ -1,0 +1,129 @@
+set,task,variant,rule,type,cells,mae,ci_lo,ci_hi
+fresh,mnli_en,A,R1,replicas,19,0.2852,0.2802,0.2909
+fresh,mnli_en,A,R1,same_family,5,0.1483,0.1406,0.156
+fresh,mnli_en,A,R1,cross_family,19,0.1065,0.0969,0.1163
+fresh,mnli_en,A,R1,mixed,51,0.1542,0.1441,0.1647
+fresh,mnli_en,A,R2,replicas,19,0.2337,0.2266,0.2436
+fresh,mnli_en,A,R2,same_family,5,0.25,0.2429,0.2606
+fresh,mnli_en,A,R2,cross_family,19,0.2067,0.2036,0.2103
+fresh,mnli_en,A,R2,mixed,51,0.2028,0.1984,0.2075
+fresh,mnli_en,A,R3,replicas,19,0.0673,0.0646,0.0777
+fresh,mnli_en,A,R3,same_family,5,0.034,0.0278,0.0452
+fresh,mnli_en,A,R3,cross_family,19,0.0387,0.0314,0.0479
+fresh,mnli_en,A,R3,mixed,51,0.0595,0.0507,0.0693
+fresh,mnli_en,A,R4,replicas,19,0.0026,0.002,0.0136
+fresh,mnli_en,A,R4,same_family,5,0.013,0.0061,0.0262
+fresh,mnli_en,A,R4,cross_family,19,0.0153,0.0108,0.0249
+fresh,mnli_en,A,R4,mixed,51,0.0164,0.0104,0.0266
+fresh,mnli_en,B,R1,replicas,19,0.2826,0.2776,0.2886
+fresh,mnli_en,B,R1,same_family,5,0.1456,0.1379,0.1533
+fresh,mnli_en,B,R1,cross_family,19,0.1077,0.0981,0.1175
+fresh,mnli_en,B,R1,mixed,51,0.1563,0.1464,0.1668
+fresh,mnli_en,B,R2,replicas,19,0.2333,0.2269,0.2432
+fresh,mnli_en,B,R2,same_family,5,0.2492,0.2429,0.2592
+fresh,mnli_en,B,R2,cross_family,19,0.2066,0.2035,0.2105
+fresh,mnli_en,B,R2,mixed,51,0.2033,0.1988,0.208
+fresh,mnli_en,B,R3,replicas,19,0.0679,0.0641,0.0783
+fresh,mnli_en,B,R3,same_family,5,0.0349,0.0276,0.0461
+fresh,mnli_en,B,R3,cross_family,19,0.037,0.0302,0.0461
+fresh,mnli_en,B,R3,mixed,51,0.0598,0.0509,0.0697
+fresh,mnli_en,B,R4,replicas,19,0.0034,0.002,0.0141
+fresh,mnli_en,B,R4,same_family,5,0.0165,0.008,0.0297
+fresh,mnli_en,B,R4,cross_family,19,0.0131,0.0102,0.0225
+fresh,mnli_en,B,R4,mixed,51,0.016,0.0102,0.0265
+fresh,snli_en,A,R1,replicas,19,0.2617,0.2552,0.2691
+fresh,snli_en,A,R1,same_family,5,0.1467,0.1412,0.1524
+fresh,snli_en,A,R1,cross_family,19,0.1507,0.1403,0.1623
+fresh,snli_en,A,R1,mixed,51,0.1977,0.1857,0.2106
+fresh,snli_en,A,R2,replicas,19,0.2463,0.2392,0.256
+fresh,snli_en,A,R2,same_family,5,0.2456,0.2397,0.2542
+fresh,snli_en,A,R2,cross_family,19,0.2124,0.209,0.2179
+fresh,snli_en,A,R2,mixed,51,0.2113,0.2071,0.2159
+fresh,snli_en,A,R3,replicas,19,0.0575,0.0542,0.0678
+fresh,snli_en,A,R3,same_family,5,0.0449,0.0399,0.0517
+fresh,snli_en,A,R3,cross_family,19,0.0726,0.0622,0.0846
+fresh,snli_en,A,R3,mixed,51,0.0982,0.0861,0.1113
+fresh,snli_en,A,R4,replicas,19,0.0033,0.0018,0.0141
+fresh,snli_en,A,R4,same_family,5,0.0191,0.0145,0.0286
+fresh,snli_en,A,R4,cross_family,19,0.0526,0.0423,0.0643
+fresh,snli_en,A,R4,mixed,51,0.0608,0.049,0.0738
+fresh,snli_en,B,R1,replicas,19,0.266,0.2607,0.2717
+fresh,snli_en,B,R1,same_family,5,0.149,0.1434,0.1546
+fresh,snli_en,B,R1,cross_family,19,0.1528,0.1424,0.1644
+fresh,snli_en,B,R1,mixed,51,0.2026,0.1908,0.2155
+fresh,snli_en,B,R2,replicas,19,0.2494,0.239,0.259
+fresh,snli_en,B,R2,same_family,5,0.2456,0.2397,0.2547
+fresh,snli_en,B,R2,cross_family,19,0.2119,0.2078,0.217
+fresh,snli_en,B,R2,mixed,51,0.2118,0.2076,0.2168
+fresh,snli_en,B,R3,replicas,19,0.0603,0.0582,0.0645
+fresh,snli_en,B,R3,same_family,5,0.0462,0.0407,0.0521
+fresh,snli_en,B,R3,cross_family,19,0.0728,0.0631,0.0845
+fresh,snli_en,B,R3,mixed,51,0.1002,0.0884,0.1132
+fresh,snli_en,B,R4,replicas,19,0.0081,0.0021,0.018
+fresh,snli_en,B,R4,same_family,5,0.0208,0.0158,0.0279
+fresh,snli_en,B,R4,cross_family,19,0.0536,0.0444,0.0652
+fresh,snli_en,B,R4,mixed,51,0.0631,0.0518,0.076
+fresh,xnli_bn,A,R1,replicas,19,0.359,0.3534,0.3661
+fresh,xnli_bn,A,R1,same_family,5,0.2291,0.2204,0.2377
+fresh,xnli_bn,A,R1,cross_family,19,0.1972,0.1856,0.2084
+fresh,xnli_bn,A,R1,mixed,51,0.303,0.2885,0.3168
+fresh,xnli_bn,A,R2,replicas,19,0.2055,0.1924,0.2194
+fresh,xnli_bn,A,R2,same_family,5,0.1987,0.1905,0.2117
+fresh,xnli_bn,A,R2,cross_family,19,0.1971,0.1905,0.2045
+fresh,xnli_bn,A,R2,mixed,51,0.2062,0.1991,0.2134
+fresh,xnli_bn,A,R3,replicas,19,0.1032,0.1005,0.1086
+fresh,xnli_bn,A,R3,same_family,5,0.0802,0.0715,0.0889
+fresh,xnli_bn,A,R3,cross_family,19,0.1207,0.1093,0.1323
+fresh,xnli_bn,A,R3,mixed,51,0.188,0.1739,0.2026
+fresh,xnli_bn,A,R4,replicas,19,0.0202,0.0113,0.0341
+fresh,xnli_bn,A,R4,same_family,5,0.0176,0.0119,0.0278
+fresh,xnli_bn,A,R4,cross_family,19,0.0633,0.0533,0.0742
+fresh,xnli_bn,A,R4,mixed,51,0.093,0.08,0.1069
+fresh,xnli_bn,B,R1,replicas,19,0.3587,0.3515,0.3658
+fresh,xnli_bn,B,R1,same_family,5,0.2269,0.2182,0.2355
+fresh,xnli_bn,B,R1,cross_family,19,0.1988,0.1873,0.21
+fresh,xnli_bn,B,R1,mixed,51,0.3031,0.2886,0.3169
+fresh,xnli_bn,B,R2,replicas,19,0.2022,0.1917,0.2161
+fresh,xnli_bn,B,R2,same_family,5,0.1983,0.1905,0.209
+fresh,xnli_bn,B,R2,cross_family,19,0.1984,0.1914,0.2058
+fresh,xnli_bn,B,R2,mixed,51,0.2055,0.1986,0.2129
+fresh,xnli_bn,B,R3,replicas,19,0.0993,0.0963,0.1115
+fresh,xnli_bn,B,R3,same_family,5,0.0787,0.0704,0.0889
+fresh,xnli_bn,B,R3,cross_family,19,0.1211,0.1105,0.1337
+fresh,xnli_bn,B,R3,mixed,51,0.1885,0.1744,0.2033
+fresh,xnli_bn,B,R4,replicas,19,0.012,0.0095,0.0245
+fresh,xnli_bn,B,R4,same_family,5,0.0171,0.0117,0.0302
+fresh,xnli_bn,B,R4,cross_family,19,0.0654,0.0549,0.0766
+fresh,xnli_bn,B,R4,mixed,51,0.0981,0.0844,0.1123
+fresh,xnli_bn (no phi4),A,R1,replicas,19,0.359,0.3534,0.3661
+fresh,xnli_bn (no phi4),A,R1,same_family,5,0.2291,0.2204,0.2377
+fresh,xnli_bn (no phi4),A,R1,cross_family,11,0.1998,0.1896,0.2107
+fresh,xnli_bn (no phi4),A,R1,mixed,51,0.3268,0.3128,0.3411
+fresh,xnli_bn (no phi4),A,R2,replicas,19,0.2055,0.1924,0.2194
+fresh,xnli_bn (no phi4),A,R2,same_family,5,0.1987,0.1905,0.2117
+fresh,xnli_bn (no phi4),A,R2,cross_family,11,0.2204,0.2127,0.2287
+fresh,xnli_bn (no phi4),A,R2,mixed,51,0.2151,0.2082,0.2228
+fresh,xnli_bn (no phi4),A,R3,replicas,19,0.1032,0.1005,0.1086
+fresh,xnli_bn (no phi4),A,R3,same_family,5,0.0802,0.0715,0.0889
+fresh,xnli_bn (no phi4),A,R3,cross_family,11,0.1378,0.1277,0.1488
+fresh,xnli_bn (no phi4),A,R3,mixed,51,0.2123,0.1976,0.2278
+fresh,xnli_bn (no phi4),A,R4,replicas,19,0.0199,0.0113,0.0337
+fresh,xnli_bn (no phi4),A,R4,same_family,5,0.0194,0.012,0.0296
+fresh,xnli_bn (no phi4),A,R4,cross_family,11,0.0949,0.0848,0.1059
+fresh,xnli_bn (no phi4),A,R4,mixed,51,0.1213,0.1074,0.136
+fresh,xnli_bn (no phi4),B,R1,replicas,19,0.3587,0.3515,0.3658
+fresh,xnli_bn (no phi4),B,R1,same_family,5,0.2269,0.2182,0.2355
+fresh,xnli_bn (no phi4),B,R1,cross_family,11,0.2031,0.193,0.2141
+fresh,xnli_bn (no phi4),B,R1,mixed,51,0.327,0.313,0.3414
+fresh,xnli_bn (no phi4),B,R2,replicas,19,0.2022,0.1917,0.2161
+fresh,xnli_bn (no phi4),B,R2,same_family,5,0.1983,0.1905,0.209
+fresh,xnli_bn (no phi4),B,R2,cross_family,11,0.2232,0.2154,0.2313
+fresh,xnli_bn (no phi4),B,R2,mixed,51,0.2147,0.208,0.2228
+fresh,xnli_bn (no phi4),B,R3,replicas,19,0.0993,0.0963,0.1115
+fresh,xnli_bn (no phi4),B,R3,same_family,5,0.0787,0.0704,0.0889
+fresh,xnli_bn (no phi4),B,R3,cross_family,11,0.139,0.1289,0.15
+fresh,xnli_bn (no phi4),B,R3,mixed,51,0.2132,0.1983,0.2287
+fresh,xnli_bn (no phi4),B,R4,replicas,19,0.0125,0.01,0.0252
+fresh,xnli_bn (no phi4),B,R4,same_family,5,0.022,0.0131,0.0347
+fresh,xnli_bn (no phi4),B,R4,cross_family,11,0.0991,0.089,0.1101
+fresh,xnli_bn (no phi4),B,R4,mixed,51,0.1273,0.113,0.1425

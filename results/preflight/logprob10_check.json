@@ -1,0 +1,11 @@
+{
+ "model": "qwen2.5-7b-q4",
+ "n_items": 102,
+ "label_differences_vs_screen": 0,
+ "raw_output_differences": 0,
+ "top_logprobs_count": [
+  10
+ ],
+ "top1_token_same": 102,
+ "max_abs_top1_logprob_diff": 0.0
+}

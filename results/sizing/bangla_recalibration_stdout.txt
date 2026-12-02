@@ -1,0 +1,148 @@
+fits ready 5 s; MNLI wrong-label check max diff 0.0
+confirm with_phi4 xnli_bn replicas 2 20 19:04:46
+confirm with_phi4 xnli_bn replicas 3 20 19:04:48
+confirm with_phi4 xnli_bn replicas 4 10 19:04:48
+confirm with_phi4 xnli_bn replicas 5 2 19:04:49
+confirm with_phi4 xnli_bn same_family 2 6 19:04:49
+confirm with_phi4 xnli_bn same_family 3 1 19:04:49
+confirm with_phi4 xnli_bn cross_family 2 39 19:04:52
+confirm with_phi4 xnli_bn cross_family 3 74 19:04:57
+confirm with_phi4 xnli_bn cross_family 4 68 19:05:02
+confirm with_phi4 xnli_bn cross_family 5 24 19:05:04
+confirm with_phi4 xnli_bn mixed 3 45 19:05:06
+confirm with_phi4 xnli_bn mixed 4 126 19:05:16
+confirm with_phi4 xnli_bn mixed 5 126 19:05:26
+confirm with_phi4 xnli_bn mixed 6 126 19:05:38
+confirm with_phi4 xnli_bn mixed 7 120 19:05:51
+confirm with_phi4 xnli_bn mixed 8 45 19:05:56
+confirm with_phi4 xnli_bn mixed 9 10 19:05:57
+confirm no_phi4 xnli_bn replicas 2 20 19:06:02
+confirm no_phi4 xnli_bn replicas 3 20 19:06:03
+confirm no_phi4 xnli_bn replicas 4 10 19:06:04
+confirm no_phi4 xnli_bn replicas 5 2 19:06:04
+confirm no_phi4 xnli_bn same_family 2 6 19:06:04
+confirm no_phi4 xnli_bn same_family 3 1 19:06:05
+confirm no_phi4 xnli_bn cross_family 2 30 19:06:06
+confirm no_phi4 xnli_bn cross_family 3 44 19:06:09
+confirm no_phi4 xnli_bn cross_family 4 24 19:06:11
+confirm no_phi4 xnli_bn mixed 3 39 19:06:14
+confirm no_phi4 xnli_bn mixed 4 102 19:06:21
+confirm no_phi4 xnli_bn mixed 5 126 19:06:32
+confirm no_phi4 xnli_bn mixed 6 84 19:06:39
+confirm no_phi4 xnli_bn mixed 7 36 19:06:43
+confirm no_phi4 xnli_bn mixed 8 9 19:06:44
+confirm no_phi4 xnli_bn mixed 9 1 19:06:44
+confirm with_phi4 xnli_bn replicas 2 20 19:06:48
+confirm with_phi4 xnli_bn replicas 3 20 19:06:49
+confirm with_phi4 xnli_bn replicas 4 10 19:06:50
+confirm with_phi4 xnli_bn replicas 5 2 19:06:50
+confirm with_phi4 xnli_bn same_family 2 6 19:06:50
+confirm with_phi4 xnli_bn same_family 3 1 19:06:50
+confirm with_phi4 xnli_bn cross_family 2 39 19:06:52
+confirm with_phi4 xnli_bn cross_family 3 74 19:06:56
+confirm with_phi4 xnli_bn cross_family 4 68 19:06:59
+confirm with_phi4 xnli_bn cross_family 5 24 19:07:00
+confirm with_phi4 xnli_bn mixed 3 45 19:07:03
+confirm with_phi4 xnli_bn mixed 4 126 19:07:10
+confirm with_phi4 xnli_bn mixed 5 126 19:07:17
+confirm with_phi4 xnli_bn mixed 6 126 19:07:25
+confirm with_phi4 xnli_bn mixed 7 120 19:07:35
+confirm with_phi4 xnli_bn mixed 8 45 19:07:38
+confirm with_phi4 xnli_bn mixed 9 10 19:07:39
+orig with_phi4 xnli_bn replicas 2 126 19:07:47
+orig with_phi4 xnli_bn replicas 3 126 19:07:53
+orig with_phi4 xnli_bn replicas 4 126 19:07:59
+orig with_phi4 xnli_bn replicas 5 126 19:08:06
+orig with_phi4 xnli_bn replicas 6 126 19:08:14
+orig with_phi4 xnli_bn replicas 7 126 19:08:22
+orig with_phi4 xnli_bn replicas 8 126 19:08:31
+orig with_phi4 xnli_bn replicas 9 126 19:08:42
+orig with_phi4 xnli_bn same_family 2 6 19:08:42
+orig with_phi4 xnli_bn same_family 3 1 19:08:42
+orig with_phi4 xnli_bn cross_family 2 39 19:08:44
+orig with_phi4 xnli_bn cross_family 3 74 19:08:47
+orig with_phi4 xnli_bn cross_family 4 68 19:08:50
+orig with_phi4 xnli_bn cross_family 5 24 19:08:51
+orig with_phi4 xnli_bn mixed 3 45 19:08:53
+orig with_phi4 xnli_bn mixed 4 126 19:08:59
+orig with_phi4 xnli_bn mixed 5 126 19:09:06
+orig with_phi4 xnli_bn mixed 6 126 19:09:14
+orig with_phi4 xnli_bn mixed 7 120 19:09:22
+orig with_phi4 xnli_bn mixed 8 45 19:09:26
+orig with_phi4 xnli_bn mixed 9 10 19:09:26
+orig no_phi4 xnli_bn replicas 2 126 19:09:31
+orig no_phi4 xnli_bn replicas 3 126 19:09:36
+orig no_phi4 xnli_bn replicas 4 126 19:09:42
+orig no_phi4 xnli_bn replicas 5 126 19:09:49
+orig no_phi4 xnli_bn replicas 6 126 19:09:57
+orig no_phi4 xnli_bn replicas 7 126 19:10:06
+orig no_phi4 xnli_bn replicas 8 126 19:10:15
+orig no_phi4 xnli_bn replicas 9 126 19:10:25
+orig no_phi4 xnli_bn same_family 2 6 19:10:25
+orig no_phi4 xnli_bn same_family 3 1 19:10:25
+orig no_phi4 xnli_bn cross_family 2 30 19:10:27
+orig no_phi4 xnli_bn cross_family 3 44 19:10:28
+orig no_phi4 xnli_bn cross_family 4 24 19:10:30
+orig no_phi4 xnli_bn mixed 3 39 19:10:32
+orig no_phi4 xnli_bn mixed 4 102 19:10:37
+orig no_phi4 xnli_bn mixed 5 126 19:10:43
+orig no_phi4 xnli_bn mixed 6 84 19:10:49
+orig no_phi4 xnli_bn mixed 7 36 19:10:51
+orig no_phi4 xnli_bn mixed 8 9 19:10:51
+orig no_phi4 xnli_bn mixed 9 1 19:10:52
+confirm with_phi4 mnli_en replicas 2 20 19:10:52
+confirm with_phi4 mnli_en replicas 3 20 19:10:53
+confirm with_phi4 mnli_en replicas 4 10 19:10:53
+confirm with_phi4 mnli_en replicas 5 2 19:10:53
+confirm with_phi4 mnli_en same_family 2 6 19:10:53
+confirm with_phi4 mnli_en same_family 3 1 19:10:53
+confirm with_phi4 mnli_en cross_family 2 39 19:10:54
+confirm with_phi4 mnli_en cross_family 3 74 19:10:56
+confirm with_phi4 mnli_en cross_family 4 68 19:10:58
+confirm with_phi4 mnli_en cross_family 5 24 19:10:58
+confirm with_phi4 mnli_en mixed 3 45 19:10:59
+confirm with_phi4 mnli_en mixed 4 126 19:11:03
+confirm with_phi4 mnli_en mixed 5 126 19:11:07
+confirm with_phi4 mnli_en mixed 6 126 19:11:11
+confirm with_phi4 mnli_en mixed 7 120 19:11:15
+confirm with_phi4 mnli_en mixed 8 45 19:11:17
+confirm with_phi4 mnli_en mixed 9 10 19:11:18
+EXPLORATORY SUMMARY
+sanity ok frozen R4 variant A on fresh mnli_en vs confirmation report 0.0132 0.0132
+sanity ok frozen R1 variant A on fresh mnli_en vs confirmation report 0.1707 0.1707
+sanity ok frozen R2 variant A on fresh mnli_en vs confirmation report 0.2124 0.2124
+sanity ok frozen R3 variant A on fresh mnli_en vs confirmation report 0.0555 0.0555
+sanity ok frozen R4 variant A on fresh xnli_bn vs confirmation report 0.0683 0.0683
+sanity ok frozen R1 variant A on fresh xnli_bn vs confirmation report 0.289 0.289
+sanity ok frozen R2 variant A on fresh xnli_bn vs confirmation report 0.2038 0.2038
+sanity ok frozen R3 variant A on fresh xnli_bn vs confirmation report 0.1515 0.1515
+sanity ok frozen R4 variant A on fresh xnli_bn (no phi4) vs confirmation report 0.0896 0.0896
+sanity ok frozen R1 variant A on fresh xnli_bn (no phi4) vs confirmation report 0.312 0.312
+sanity ok frozen R2 variant A on fresh xnli_bn (no phi4) vs confirmation report 0.2127 0.2127
+sanity ok frozen R3 variant A on fresh xnli_bn (no phi4) vs confirmation report 0.171 0.171
+sanity ok frozen R4 variant B on fresh mnli_en vs confirmation report 0.0129 0.0129
+sanity ok frozen R1 variant B on fresh mnli_en vs confirmation report 0.1715 0.1715
+sanity ok frozen R2 variant B on fresh mnli_en vs confirmation report 0.2125 0.2125
+sanity ok frozen R3 variant B on fresh mnli_en vs confirmation report 0.0555 0.0555
+sanity ok frozen R4 variant B on fresh xnli_bn vs confirmation report 0.0698 0.0698
+sanity ok frozen R1 variant B on fresh xnli_bn vs confirmation report 0.2892 0.2892
+sanity ok frozen R2 variant B on fresh xnli_bn vs confirmation report 0.203 0.203
+sanity ok frozen R3 variant B on fresh xnli_bn vs confirmation report 0.151 0.151
+sanity ok frozen R4 variant B on fresh xnli_bn (no phi4) vs confirmation report 0.0922 0.0922
+sanity ok frozen R1 variant B on fresh xnli_bn (no phi4) vs confirmation report 0.3123 0.3123
+sanity ok frozen R2 variant B on fresh xnli_bn (no phi4) vs confirmation report 0.2121 0.2121
+sanity ok frozen R3 variant B on fresh xnli_bn (no phi4) vs confirmation report 0.1707 0.1707
+sanity ok frozen R1 in-sample on original xnli_bn, with_phi4, vs exploratory report 0.3511 0.3511
+sanity ok frozen R2 in-sample on original xnli_bn, with_phi4, vs exploratory report 0.1896 0.1896
+sanity ok frozen R3 in-sample on original xnli_bn, with_phi4, vs exploratory report 0.164 0.164
+sanity ok frozen R4 in-sample on original xnli_bn, with_phi4, vs exploratory report 0.048 0.048
+sanity ok R4-bn in-sample on original xnli_bn, with_phi4 (no earlier number exists; must be below frozen R4 in-sample) 0.048 0.0304
+sanity ok frozen R1 in-sample on original xnli_bn, no_phi4, vs exploratory report 0.3739 0.3739
+sanity ok frozen R2 in-sample on original xnli_bn, no_phi4, vs exploratory report 0.196 0.196
+sanity ok frozen R3 in-sample on original xnli_bn, no_phi4, vs exploratory report 0.1809 0.1809
+sanity ok frozen R4 in-sample on original xnli_bn, no_phi4, vs exploratory report 0.0643 0.0643
+sanity ok R4-bn in-sample on original xnli_bn, no_phi4 (no earlier number exists; must be below frozen R4 in-sample) 0.0643 0.0323
+sanity ok MNLI wrong-label distributions recomputed from the original runs vs frozen fit file (max abs diff) 0.0 0.0
+- with_phi4: from frozen R4 variant B (0.0698), Bangla correlations alone give 0.0347, Bangla wrong labels alone give 0.0793, both give 0.0452 (R4-bn B). Variant A: frozen 0.0683, R4-bn 0.0370. R4-bn reaches 0.05 in both variants.
+- no_phi4: from frozen R4 variant B (0.0922), Bangla correlations alone give 0.0564, Bangla wrong labels alone give 0.0807, both give 0.0462 (R4-bn B). Variant A: frozen 0.0896, R4-bn 0.0374. R4-bn reaches 0.05 in both variants.
+elapsed 402 s

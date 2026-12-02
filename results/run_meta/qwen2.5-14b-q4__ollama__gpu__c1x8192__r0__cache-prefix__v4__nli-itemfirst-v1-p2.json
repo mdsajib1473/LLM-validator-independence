@@ -1,0 +1,143 @@
+{
+ "config_id": "qwen2.5-14b-q4__ollama__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2",
+ "model": "qwen2.5-14b-q4",
+ "model_info": {
+  "family": "qwen2.5",
+  "size": "14B",
+  "quant": "Q4_K_M",
+  "ollama_tag": "qwen2.5:14b",
+  "digest": "2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54"
+ },
+ "gguf_path": "C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54",
+ "runtime": "ollama",
+ "runtime_build": "0.40.2",
+ "hardware": "gpu",
+ "concurrency": 1,
+ "restart": 0,
+ "cache_mode": "prefix",
+ "cache_setting": {
+  "env": {
+   "LLAMA_ARG_CACHE_RAM": 0
+  },
+  "note": "Ollama runner always sends cached prompts to its slot; host cache disabled through LLAMA_ARG_CACHE_RAM=0"
+ },
+ "settings": {
+  "settings_version": "v4",
+  "ctx_per_slot": {
+   "1": 8192,
+   "4": 3072
+  },
+  "reference_configs": {
+   "c1x3072": "single request at the 4-slot per-slot context, so c1x3072 against c4x3072 changes only concurrency; pass --concurrency 1 --ctx-per-slot 3072"
+  },
+  "ctx_per_slot_note": "4 slots x 8192 does not fit qwen2.5-14b-q4 (8148 MiB weights + 6144 MiB KV + 258 MiB compute, 3.4 GB spilled to shared memory); 4 x 4096 needs about 11.5 GB; 4 x 3072 fits all 9 models on both runtimes with no spill",
+  "load_mode": "none",
+  "load_mode_note": "Ollama 0.40.2 disables mmap for its llama-server (load_mode = none); upstream set to the same",
+  "log_verbosity": 4,
+  "n_gpu_layers": 999,
+  "flash_attn": "on",
+  "batch": 1024,
+  "ubatch": 1024,
+  "threads": 8,
+  "kv_cache_type": "f16",
+  "fit": "off",
+  "keep": 4,
+  "seed": 42,
+  "temperature": 0.0,
+  "top_k": 1,
+  "max_tokens": 4,
+  "max_tokens_note": "replay.py takes max_tokens from the prompt format in harness/prompts.py FORMATS (letters 4, words 8)",
+  "top_logprobs": 5,
+  "default_cache_mode": "prefix",
+  "prompt_format": "letters-p2",
+  "prompt_format_note": "chosen on dev data, see config/prompt_selection.json",
+  "cache_modes": {
+   "prefix": {
+    "description": "slot prefix reuse on, host RAM prompt cache off; identical on both runtimes",
+    "llamacpp": {
+     "cache_prompt": true,
+     "cache_ram_mib": 0,
+     "cache_reuse": 0
+    },
+    "ollama": {
+     "env": {
+      "LLAMA_ARG_CACHE_RAM": 0
+     },
+     "note": "Ollama runner always sends cached prompts to its slot; host cache disabled through LLAMA_ARG_CACHE_RAM=0"
+    }
+   },
+   "off": {
+    "description": "no prompt reuse at all; side experiment",
+    "llamacpp": {
+     "cache_prompt": false,
+     "cache_ram_mib": 0,
+     "cache_reuse": 0
+    },
+    "ollama": null
+   },
+   "full": {
+    "description": "slot prefix reuse on and host RAM prompt cache at llama.cpp default 8192 MiB; side experiment",
+    "llamacpp": {
+     "cache_prompt": true,
+     "cache_ram_mib": 8192,
+     "cache_reuse": 0
+    },
+    "ollama": {
+     "env": {
+      "LLAMA_ARG_CACHE_RAM": 8192
+     }
+    }
+   }
+  },
+  "llamacpp": {
+   "port": 8091,
+   "kv_unified": false
+  },
+  "ollama": {
+   "port": 11500
+  }
+ },
+ "prompt_format": "letters-p2",
+ "prompt_version": "nli-itemfirst-v1-p2",
+ "max_tokens": 4,
+ "split": "eval",
+ "ctx_per_slot": 8192,
+ "template_sha256": "d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4",
+ "bos_stripped_from_render": true,
+ "server_cmdline": [
+  "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54 --port 64755 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+ ],
+ "server_log": "C:\\Projects\\BlockSys 2027\\results\\server_logs\\ollama_qwen2.5-14b-q4_qwen2.5-14b-q4__ollama__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2.log",
+ "ready_s": 15.88425612449646,
+ "gpu_before": {
+  "used_mib": 515,
+  "total_mib": 12288
+ },
+ "gpu_loaded": {
+  "used_mib": 10558,
+  "total_mib": 12288
+ },
+ "started": "2026-11-29T05:33:26",
+ "gpu_after": {
+  "used_mib": 10566,
+  "total_mib": 12288
+ },
+ "load_fit": {
+  "layers_offloaded": "49/49",
+  "buffers_mib": {
+   "CUDA0_model": 8148.38,
+   "CUDA_Host_model": 417.66,
+   "CUDA_Host_output": 0.58,
+   "CUDA0_KV": 1536.0,
+   "CUDA0_compute": 238.02,
+   "CUDA_Host_compute": 56.02
+  },
+  "cuda0_required_mib": 9922.4,
+  "host_model_buffer_mib": 417.7,
+  "dedicated_mib": 10044,
+  "shared_mib": 556,
+  "spill_suspected": false
+ },
+ "finished": "2026-11-29T05:34:11",
+ "n_items": 150
+}

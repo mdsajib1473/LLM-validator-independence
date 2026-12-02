@@ -1,0 +1,15 @@
+0.00.120.798 I srv  llama_server: initializing ...
+0.00.120.808 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.121.000 I srv  init_listene: The UI is disabled
+0.00.121.003 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.121.107 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.125.346 I srv    load_model: loading model 'C:\Users\ADMIN\.ollama\models\blobs\sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c'
+0.00.468.494 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.468.532 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.513.646 W load: '</s>' is a normal token here, removing it from EOG list
+0.04.014.856 W resolve_fused_ops: layer 24 is assigned to device CPU but Flash Attention is assigned to device CUDA0 (usually due to missing support)
+0.04.014.860 W resolve_fused_ops: Flash Attention not supported, set to disabled
+0.04.028.321 I cmn          init: llama threadpool init, n_threads = 8
+0.04.515.129 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 2048, kv_unified = 'true'
+0.04.532.115 I srv  server_run_i: model loaded
+0.04.532.638 I srv  server_on_li: listening on http://127.0.0.1:8092

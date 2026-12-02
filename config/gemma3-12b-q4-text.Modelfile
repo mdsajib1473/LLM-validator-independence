@@ -1,0 +1,5 @@
+FROM C:\Users\ADMIN\.ollama\models\blobs\sha256-13576eb6dd8d9d04b4da04d015ff343968628d3c2984195569d9d3585651d4f1
+PARAMETER stop <end_of_turn>
+PARAMETER temperature 1
+PARAMETER top_k 64
+PARAMETER top_p 0.95

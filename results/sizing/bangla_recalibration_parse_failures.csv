@@ -1,0 +1,11 @@
+build,original_mnli_en_parse_failure_share,original_mnli_en_parse_failure_share_of_errors,original_xnli_bn_parse_failure_share,original_xnli_bn_parse_failure_share_of_errors,fresh_mnli_en_parse_failure_share,fresh_mnli_en_parse_failure_share_of_errors,fresh_xnli_bn_parse_failure_share,fresh_xnli_bn_parse_failure_share_of_errors
+qwen2.5-7b-q4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+qwen2.5-7b-q8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+qwen2.5-14b-q4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+llama3.1-8b-q4,0.0,0.0,0.04,0.0818,0.001,0.0025,0.033,0.0646
+llama3.1-8b-q8,0.0,0.0,0.002,0.004,0.001,0.0024,0.003,0.0057
+gemma4-e4b-q4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemma4-e4b-q8,0.001,0.0028,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b-q4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-7b-q8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phi4-14b-q4,0.002,0.0119,0.27,0.5769,0.001,0.0068,0.25,0.5365

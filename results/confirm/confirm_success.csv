@@ -1,0 +1,17 @@
+task,rule,mae_A,ci_A_lo,ci_A_hi,mae_B,ci_B_lo,ci_B_hi,le_0_05,below_r1,success
+mnli_en,R1,0.1707,0.1628,0.1787,0.1715,0.1636,0.1795,False,n/a (baseline),False
+mnli_en,R2,0.2124,0.208,0.217,0.2125,0.2082,0.2172,False,no,False
+mnli_en,R3,0.0555,0.0492,0.0644,0.0555,0.0488,0.0643,False,yes,False
+mnli_en,R4,0.0132,0.0094,0.0223,0.0129,0.0094,0.0221,True,yes,True
+snli_en,R1,0.1984,0.1888,0.2085,0.2025,0.1932,0.2124,False,n/a (baseline),False
+snli_en,R2,0.2204,0.2171,0.2247,0.2212,0.2173,0.2258,False,no,False
+snli_en,R3,0.0819,0.0729,0.0928,0.0837,0.0756,0.0934,False,yes,False
+snli_en,R4,0.0453,0.0373,0.0561,0.0478,0.0407,0.057,True,yes,True
+xnli_bn,R1,0.289,0.2785,0.2999,0.2892,0.2785,0.3001,False,n/a (baseline),False
+xnli_bn,R2,0.2038,0.1979,0.2099,0.203,0.1974,0.2091,False,yes,False
+xnli_bn,R3,0.1515,0.1422,0.1624,0.151,0.1411,0.164,False,yes,False
+xnli_bn,R4,0.0683,0.0602,0.0777,0.0698,0.0616,0.0819,False,yes,False
+xnli_bn (no phi4),R1,0.312,0.3013,0.323,0.3123,0.3014,0.3235,False,n/a (baseline),False
+xnli_bn (no phi4),R2,0.2127,0.2072,0.2186,0.2121,0.207,0.2182,False,yes,False
+xnli_bn (no phi4),R3,0.171,0.1616,0.1821,0.1707,0.1605,0.1836,False,yes,False
+xnli_bn (no phi4),R4,0.0896,0.0812,0.0993,0.0922,0.0833,0.1046,False,yes,False

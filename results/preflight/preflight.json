@@ -1,0 +1,1302 @@
+{
+ "qwen2.5-7b-q4": {
+  "model": "qwen2.5-7b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "bos_text": "<|endoftext|>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     151644,
+     "<|im_start|>"
+    ],
+    [
+     8948,
+     "system"
+    ],
+    [
+     198,
+     "\n"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     151644,
+     "<|im_start|>"
+    ],
+    [
+     8948,
+     "system"
+    ],
+    [
+     198,
+     "\n"
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     151644,
+     "<|im_start|>"
+    ],
+    [
+     8948,
+     "system"
+    ],
+    [
+     198,
+     "\n"
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     32,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     33,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     34,
+     "C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": false,
+  "llamacpp_cache_probe": {
+   "same_prompt_twice": [
+    [
+     128,
+     27
+    ],
+    [
+     128,
+     127
+    ]
+   ],
+   "earlier_item_again": [
+    127,
+    27
+   ],
+   "unseen_item": [
+    153,
+    27
+   ]
+  },
+  "llamacpp_cmdline": [
+   "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 -c 8192 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified"
+  ],
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 59835 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     128,
+     27
+    ],
+    [
+     128,
+     127
+    ]
+   ],
+   "earlier_item_again": [
+    127,
+    27
+   ],
+   "unseen_item": [
+    153,
+    27
+   ]
+  },
+  "cached_tokens_llamacpp": [
+   0,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   31,
+   28,
+   27,
+   27,
+   27,
+   28,
+   28,
+   30,
+   28,
+   28
+  ],
+  "cached_tokens_ollama": [
+   0,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   31,
+   28,
+   27,
+   27,
+   27,
+   28,
+   28,
+   30,
+   28,
+   28
+  ],
+  "cached_match": 20,
+  "prompt_tokens_llamacpp": [
+   128,
+   127,
+   116,
+   138,
+   145,
+   123,
+   137,
+   140,
+   128,
+   131,
+   139,
+   121,
+   127,
+   119,
+   233,
+   339,
+   333,
+   196,
+   176,
+   192
+  ],
+  "prompt_tokens_ollama": [
+   128,
+   127,
+   116,
+   138,
+   145,
+   123,
+   137,
+   140,
+   128,
+   131,
+   139,
+   121,
+   127,
+   119,
+   233,
+   339,
+   333,
+   196,
+   176,
+   192
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   "A",
+   "A",
+   "B",
+   "B",
+   "C",
+   "B",
+   "B",
+   "A",
+   "A",
+   "B",
+   "B",
+   "C",
+   "B",
+   "A",
+   "B",
+   "A",
+   "A",
+   "B",
+   "B",
+   "B"
+  ],
+  "outputs_ollama": [
+   "A",
+   "A",
+   "B",
+   "B",
+   "C",
+   "B",
+   "B",
+   "A",
+   "A",
+   "B",
+   "B",
+   "C",
+   "B",
+   "A",
+   "B",
+   "A",
+   "A",
+   "B",
+   "B",
+   "B"
+  ],
+  "ollama_thinking_fields": [],
+  "outputs_match": 20,
+  "thinking_marker_in_output": false
+ },
+ "qwen2.5-14b-q4": {
+  "model": "qwen2.5-14b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "bos_text": "<|endoftext|>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     151644,
+     "<|im_start|>"
+    ],
+    [
+     8948,
+     "system"
+    ],
+    [
+     198,
+     "\n"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     151644,
+     "<|im_start|>"
+    ],
+    [
+     8948,
+     "system"
+    ],
+    [
+     198,
+     "\n"
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     151644,
+     "<|im_start|>"
+    ],
+    [
+     8948,
+     "system"
+    ],
+    [
+     198,
+     "\n"
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     32,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     33,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     34,
+     "C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": false,
+  "llamacpp_cache_probe": {
+   "same_prompt_twice": [
+    [
+     128,
+     27
+    ],
+    [
+     128,
+     127
+    ]
+   ],
+   "earlier_item_again": [
+    127,
+    27
+   ],
+   "unseen_item": [
+    153,
+    27
+   ]
+  },
+  "llamacpp_cmdline": [
+   "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54 -c 8192 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified"
+  ],
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54 --port 60033 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     128,
+     27
+    ],
+    [
+     128,
+     127
+    ]
+   ],
+   "earlier_item_again": [
+    127,
+    27
+   ],
+   "unseen_item": [
+    153,
+    27
+   ]
+  },
+  "cached_tokens_llamacpp": [
+   0,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   31,
+   28,
+   27,
+   27,
+   27,
+   28,
+   28,
+   30,
+   28,
+   28
+  ],
+  "cached_tokens_ollama": [
+   0,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   31,
+   28,
+   27,
+   27,
+   27,
+   28,
+   28,
+   30,
+   28,
+   28
+  ],
+  "cached_match": 20,
+  "prompt_tokens_llamacpp": [
+   128,
+   127,
+   116,
+   138,
+   145,
+   123,
+   137,
+   140,
+   128,
+   131,
+   139,
+   121,
+   127,
+   119,
+   233,
+   339,
+   333,
+   196,
+   176,
+   192
+  ],
+  "prompt_tokens_ollama": [
+   128,
+   127,
+   116,
+   138,
+   145,
+   123,
+   137,
+   140,
+   128,
+   131,
+   139,
+   121,
+   127,
+   119,
+   233,
+   339,
+   333,
+   196,
+   176,
+   192
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   "A",
+   "B\n\nThe premise",
+   "B",
+   "B",
+   "C",
+   "B",
+   "A",
+   "A",
+   "A",
+   "B",
+   "A",
+   "C",
+   "B",
+   "A",
+   "C\n\nThe premise",
+   "A",
+   "A\n\nThe premise",
+   "B\n\nThe premise",
+   "B\n\nThe premise",
+   "B\n\nThe premise"
+  ],
+  "outputs_ollama": [
+   "A",
+   "B\n\nThe premise",
+   "B",
+   "B",
+   "C",
+   "B",
+   "A",
+   "A",
+   "A",
+   "B",
+   "A",
+   "C",
+   "B",
+   "A",
+   "C\n\nThe premise",
+   "A\n\nThe premise",
+   "A\n\nThe premise",
+   "B\n\nThe premise",
+   "B\n\nThe premise",
+   "B\n\nThe premise"
+  ],
+  "ollama_thinking_fields": [],
+  "outputs_match": 19,
+  "thinking_marker_in_output": false
+ },
+ "llama3.1-8b-q4": {
+  "model": "llama3.1-8b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "template_diff_example": {
+   "at": 95,
+   "mine": "er_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPremise: Jon was fighting at full speed, sweat forming o",
+   "llamacpp": "er_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 29 Nov 2026\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPremise: Jon was fighting at full speed, sweat forming o"
+  },
+  "bos_text": "<|begin_of_text|>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128006,
+     "<|start_header_id|>"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128006,
+     "<|start_header_id|>"
+    ],
+    [
+     9125,
+     "system"
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128006,
+     "<|start_header_id|>"
+    ],
+    [
+     9125,
+     "system"
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     32,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     33,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     34,
+     "C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": true,
+  "llamacpp_cache_probe": {
+   "same_prompt_twice": [
+    [
+     134,
+     33
+    ],
+    [
+     134,
+     133
+    ]
+   ],
+   "earlier_item_again": [
+    133,
+    33
+   ],
+   "unseen_item": [
+    159,
+    33
+   ]
+  },
+  "llamacpp_cmdline": [
+   "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 -c 8192 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified"
+  ],
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 --port 60211 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     134,
+     33
+    ],
+    [
+     134,
+     133
+    ]
+   ],
+   "earlier_item_again": [
+    133,
+    33
+   ],
+   "unseen_item": [
+    159,
+    33
+   ]
+  },
+  "cached_tokens_llamacpp": [
+   0,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   37,
+   34,
+   33,
+   33,
+   33,
+   34,
+   34,
+   37,
+   34,
+   34
+  ],
+  "cached_tokens_ollama": [
+   1,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   33,
+   37,
+   34,
+   33,
+   33,
+   33,
+   34,
+   34,
+   37,
+   34,
+   34
+  ],
+  "cached_match": 19,
+  "prompt_tokens_llamacpp": [
+   134,
+   133,
+   122,
+   144,
+   151,
+   129,
+   143,
+   146,
+   134,
+   137,
+   145,
+   127,
+   133,
+   125,
+   252,
+   387,
+   353,
+   210,
+   190,
+   208
+  ],
+  "prompt_tokens_ollama": [
+   134,
+   133,
+   122,
+   144,
+   151,
+   129,
+   143,
+   146,
+   134,
+   137,
+   145,
+   127,
+   133,
+   125,
+   252,
+   387,
+   353,
+   210,
+   190,
+   208
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   "A.",
+   "A.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A\n\nয",
+   "A\n\nপ",
+   "A.",
+   "A.",
+   "A."
+  ],
+  "outputs_ollama": [
+   "A.",
+   "B.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A\n\nয",
+   "A\n\nপ",
+   "A.",
+   "A.",
+   "A."
+  ],
+  "ollama_thinking_fields": [],
+  "outputs_match": 19,
+  "thinking_marker_in_output": false
+ },
+ "gemma4-e4b-q4": {
+  "model": "gemma4-e4b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "bos_text": "<bos>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     2,
+     "<bos>"
+    ],
+    [
+     2,
+     "<bos>"
+    ],
+    [
+     105,
+     "<|turn>"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     2,
+     "<bos>"
+    ],
+    [
+     105,
+     "<|turn>"
+    ],
+    [
+     2364,
+     "user"
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     2,
+     "<bos>"
+    ],
+    [
+     105,
+     "<|turn>"
+    ],
+    [
+     2364,
+     "user"
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     236776,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     236799,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     236780,
+     "C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": true,
+  "llamacpp_cache_probe": {
+   "same_prompt_twice": [
+    [
+     113,
+     0
+    ],
+    [
+     113,
+     108
+    ]
+   ],
+   "earlier_item_again": [
+    110,
+    0
+   ],
+   "unseen_item": [
+    138,
+    0
+   ]
+  },
+  "llamacpp_cmdline": [
+   "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c -c 8192 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified"
+  ],
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c --port 60383 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-4cb21b935cd7e79daed76f3154e82f2f160ad7a9d8d22cb5f14c7b93d5fb38ba --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     113,
+     0
+    ],
+    [
+     113,
+     108
+    ]
+   ],
+   "earlier_item_again": [
+    110,
+    0
+   ],
+   "unseen_item": [
+    138,
+    0
+   ]
+  },
+  "cached_tokens_llamacpp": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cached_tokens_ollama": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cached_match": 20,
+  "prompt_tokens_llamacpp": [
+   113,
+   110,
+   100,
+   119,
+   131,
+   108,
+   123,
+   124,
+   113,
+   115,
+   124,
+   106,
+   112,
+   104,
+   131,
+   152,
+   161,
+   121,
+   117,
+   120
+  ],
+  "prompt_tokens_ollama": [
+   113,
+   110,
+   100,
+   119,
+   131,
+   108,
+   123,
+   124,
+   113,
+   115,
+   124,
+   106,
+   112,
+   104,
+   131,
+   152,
+   161,
+   121,
+   117,
+   120
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   "A",
+   "B",
+   "B",
+   "B",
+   "B",
+   "B",
+   "B",
+   "A",
+   "A",
+   "B",
+   "A",
+   "C",
+   "B",
+   "A",
+   "B",
+   "A",
+   "A",
+   "B",
+   "A",
+   "A"
+  ],
+  "outputs_ollama": [
+   "A",
+   "B",
+   "B",
+   "B",
+   "C",
+   "B",
+   "B",
+   "A",
+   "A",
+   "B",
+   "A",
+   "C",
+   "B",
+   "A",
+   "B",
+   "A",
+   "A",
+   "B",
+   "A",
+   "A"
+  ],
+  "ollama_thinking_fields": [],
+  "outputs_match": 19,
+  "thinking_marker_in_output": false
+ },
+ "mistral-7b-q4": {
+  "model": "mistral-7b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "bos_text": "<s>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     1,
+     "<s>"
+    ],
+    [
+     1,
+     "<s>"
+    ],
+    [
+     3,
+     "[INST]"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     1,
+     "<s>"
+    ],
+    [
+     3,
+     "[INST]"
+    ],
+    [
+     29473,
+     " "
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     1,
+     "<s>"
+    ],
+    [
+     3,
+     "[INST]"
+    ],
+    [
+     29473,
+     " "
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     1098,
+     " A"
+    ]
+   ],
+   "B": [
+    [
+     1133,
+     " B"
+    ]
+   ],
+   "C": [
+    [
+     1102,
+     " C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": true,
+  "llamacpp_cache_probe": {
+   "same_prompt_twice": [
+    [
+     121,
+     6
+    ],
+    [
+     121,
+     120
+    ]
+   ],
+   "earlier_item_again": [
+    120,
+    6
+   ],
+   "unseen_item": [
+    150,
+    6
+   ]
+  },
+  "llamacpp_cmdline": [
+   "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f -c 8192 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified"
+  ],
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f --port 60562 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     121,
+     6
+    ],
+    [
+     121,
+     120
+    ]
+   ],
+   "earlier_item_again": [
+    120,
+    6
+   ],
+   "unseen_item": [
+    150,
+    6
+   ]
+  },
+  "cached_tokens_llamacpp": [
+   0,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   10,
+   7,
+   6,
+   6,
+   6,
+   7,
+   7,
+   9,
+   7,
+   7
+  ],
+  "cached_tokens_ollama": [
+   1,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   10,
+   7,
+   6,
+   6,
+   6,
+   7,
+   7,
+   9,
+   7,
+   7
+  ],
+  "cached_match": 19,
+  "prompt_tokens_llamacpp": [
+   121,
+   120,
+   108,
+   137,
+   143,
+   115,
+   134,
+   131,
+   120,
+   124,
+   131,
+   114,
+   122,
+   112,
+   222,
+   333,
+   337,
+   195,
+   171,
+   192
+  ],
+  "prompt_tokens_ollama": [
+   121,
+   120,
+   108,
+   137,
+   143,
+   115,
+   134,
+   131,
+   120,
+   124,
+   131,
+   114,
+   122,
+   112,
+   222,
+   333,
+   337,
+   195,
+   171,
+   192
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   " A",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " C, the hypothesis",
+   " B. Neut",
+   " B. Neut",
+   " A (Entail",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " C. Contr",
+   " B. Neut",
+   " B. Neut",
+   " C (the hypothesis",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut"
+  ],
+  "outputs_ollama": [
+   " A",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " C, the hypothesis",
+   " B. Neut",
+   " B. Neut",
+   " A (Entail",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " C. Contr",
+   " B. Neut",
+   " A. Entail",
+   " C (the hypothesis",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut",
+   " B. Neut"
+  ],
+  "ollama_thinking_fields": [],
+  "outputs_match": 19,
+  "thinking_marker_in_output": false
+ }
+}

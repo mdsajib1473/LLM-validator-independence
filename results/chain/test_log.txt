@@ -1,0 +1,15 @@
+
+
+  QuorumRegistry
+    ✔ rejects invalid configuration (247ms)
+    ✔ accepts an honest quorum and emits events (38ms)
+    ✔ reports NoQuorum when no label reaches q
+    ✔ colluders at the quorum edge: q - 1 fail, q succeed
+    ✔ a validator that never reveals counts as missing
+    ✔ rejects a wrong salt and a changed label
+    ✔ rejects replay of a reveal on another item id
+    ✔ rejects double commits, late commits, early and late reveals, early finalize, bad labels and non-validators
+
+
+  8 passing (377ms)
+

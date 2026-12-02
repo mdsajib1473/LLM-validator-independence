@@ -1,0 +1,25 @@
+qwen2.5-7b-q4__llamacpp__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.673
+qwen2.5-7b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.667
+qwen2.5-14b-q4__llamacpp__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.813
+qwen2.5-14b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.813
+llama3.1-8b-q4__llamacpp__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.407
+llama3.1-8b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=2 acc=0.420
+gemma4-e4b-q4__llamacpp__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.653
+gemma4-e4b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.667
+mistral-7b-q4__llamacpp__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.540
+mistral-7b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1 items=150 parse_fail=0 acc=0.567
+qwen2.5-7b-q4    mnli_en  acc lc 0.80 ol 0.80 | pf lc 0.00 ol 0.00 | s/item lc 0.093 ol 0.106 | flip 0.00 | tokmis 0 cachemis 0
+qwen2.5-7b-q4    snli_en  acc lc 0.80 ol 0.78 | pf lc 0.00 ol 0.00 | s/item lc 0.080 ol 0.089 | flip 0.02 | tokmis 0 cachemis 0
+qwen2.5-7b-q4    xnli_bn  acc lc 0.42 ol 0.42 | pf lc 0.00 ol 0.00 | s/item lc 0.150 ol 0.162 | flip 0.00 | tokmis 0 cachemis 0 FLAG
+qwen2.5-14b-q4   mnli_en  acc lc 0.82 ol 0.82 | pf lc 0.00 ol 0.00 | s/item lc 0.190 ol 0.202 | flip 0.00 | tokmis 0 cachemis 0
+qwen2.5-14b-q4   snli_en  acc lc 0.96 ol 0.96 | pf lc 0.00 ol 0.00 | s/item lc 0.152 ol 0.161 | flip 0.00 | tokmis 0 cachemis 0
+qwen2.5-14b-q4   xnli_bn  acc lc 0.66 ol 0.66 | pf lc 0.00 ol 0.00 | s/item lc 0.364 ol 0.368 | flip 0.00 | tokmis 0 cachemis 0
+llama3.1-8b-q4   mnli_en  acc lc 0.40 ol 0.40 | pf lc 0.00 ol 0.00 | s/item lc 0.119 ol 0.135 | flip 0.04 | tokmis 0 cachemis 0 FLAG
+llama3.1-8b-q4   snli_en  acc lc 0.46 ol 0.50 | pf lc 0.00 ol 0.00 | s/item lc 0.103 ol 0.117 | flip 0.04 | tokmis 0 cachemis 0 FLAG
+llama3.1-8b-q4   xnli_bn  acc lc 0.36 ol 0.36 | pf lc 0.00 ol 0.04 | s/item lc 0.199 ol 0.213 | flip 0.06 | tokmis 0 cachemis 0 FLAG
+gemma4-e4b-q4    mnli_en  acc lc 0.66 ol 0.68 | pf lc 0.00 ol 0.00 | s/item lc 0.090 ol 0.142 | flip 0.02 | tokmis 0 cachemis 0
+gemma4-e4b-q4    snli_en  acc lc 0.70 ol 0.70 | pf lc 0.00 ol 0.00 | s/item lc 0.076 ol 0.112 | flip 0.00 | tokmis 0 cachemis 0
+gemma4-e4b-q4    xnli_bn  acc lc 0.60 ol 0.62 | pf lc 0.00 ol 0.00 | s/item lc 0.085 ol 0.121 | flip 0.02 | tokmis 0 cachemis 0
+mistral-7b-q4    mnli_en  acc lc 0.62 ol 0.62 | pf lc 0.00 ol 0.00 | s/item lc 0.131 ol 0.142 | flip 0.00 | tokmis 0 cachemis 0
+mistral-7b-q4    snli_en  acc lc 0.74 ol 0.78 | pf lc 0.00 ol 0.00 | s/item lc 0.116 ol 0.130 | flip 0.04 | tokmis 0 cachemis 0
+mistral-7b-q4    xnli_bn  acc lc 0.26 ol 0.30 | pf lc 0.00 ol 0.00 | s/item lc 0.202 ol 0.213 | flip 0.04 | tokmis 0 cachemis 0 FLAG

@@ -1,0 +1,225 @@
+{
+ "llama3.1-8b-q4": {
+  "model": "llama3.1-8b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "template_diff_example": {
+   "at": 95,
+   "mine": "er_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPremise: Jon was fighting at full speed, sweat forming o",
+   "llamacpp": "er_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 29 Nov 2026\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nPremise: Jon was fighting at full speed, sweat forming o"
+  },
+  "bos_text": "<|begin_of_text|>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128006,
+     "<|start_header_id|>"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128006,
+     "<|start_header_id|>"
+    ],
+    [
+     9125,
+     "system"
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    [
+     128006,
+     "<|start_header_id|>"
+    ],
+    [
+     9125,
+     "system"
+    ]
+   ]
+  },
+  "answer_tokens": {
+   "A": [
+    [
+     32,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     33,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     34,
+     "C"
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     32,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     33,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     34,
+     "C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": true,
+  "llamacpp_tokenize_count": 134,
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 --port 56036 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4",
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 --port 56209 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     134,
+     33
+    ],
+    [
+     134,
+     133
+    ]
+   ],
+   "earlier_item_again": [
+    133,
+    33
+   ],
+   "unseen_item": [
+    159,
+    33
+   ],
+   "latency_s": [
+    0.126,
+    0.06,
+    0.105,
+    0.137
+   ]
+  },
+  "prompt_tokens_llamacpp": [
+   134,
+   133,
+   122,
+   144,
+   151,
+   129,
+   143,
+   146,
+   134,
+   137,
+   145,
+   127,
+   133,
+   125,
+   252,
+   387,
+   353,
+   210,
+   190,
+   208
+  ],
+  "prompt_tokens_ollama": [
+   134,
+   133,
+   122,
+   144,
+   151,
+   129,
+   143,
+   146,
+   134,
+   137,
+   145,
+   127,
+   133,
+   125,
+   252,
+   387,
+   353,
+   210,
+   190,
+   208
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   "A.",
+   "A.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A\n\nয",
+   "A\n\nপ",
+   "A.",
+   "A.",
+   "A."
+  ],
+  "outputs_ollama": [
+   "A.",
+   "B.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A.",
+   "B.",
+   "A.",
+   "B.",
+   "A.",
+   "A.",
+   "A.",
+   "A\n\nয",
+   "A\n\nপ",
+   "A.",
+   "A.",
+   "A."
+  ],
+  "ollama_thinking_fields": [],
+  "thinking_marker_in_output": false
+ }
+}

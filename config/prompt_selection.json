@@ -1,0 +1,126 @@
+{
+ "selected_format": "letters-p2",
+ "selected_prompt_version": "nli-itemfirst-v1-p2",
+ "letter_mapping": {
+  "A": "contradiction",
+  "B": "entailment",
+  "C": "neutral"
+ },
+ "applies_to": "all models, all runtimes; no model-specific prompt",
+ "selected_on": "data/dev (150 items per task: MNLI validation_mismatched, SNLI validation, xnli_bn validation), never data/eval",
+ "selection_run": "results/dev/format_selection.json, llamacpp b12835, GPU, c1x8192, cache prefix, settings v4, 5 Q4 models",
+ "criteria": "highest mean accuracy over the 15 model x task cells, then highest mean minimum per-label recall, then parse failures",
+ "dev_means": {
+  "letters-p0": {
+   "mean_acc": 0.618,
+   "mean_min_recall": 0.34,
+   "worst_cell_acc": 0.33,
+   "mean_parse_fail": 0.002
+  },
+  "letters-p1": {
+   "mean_acc": 0.604,
+   "mean_min_recall": 0.353,
+   "worst_cell_acc": 0.33,
+   "mean_parse_fail": 0.004
+  },
+  "letters-p2": {
+   "mean_acc": 0.647,
+   "mean_min_recall": 0.384,
+   "worst_cell_acc": 0.39,
+   "mean_parse_fail": 0.002
+  },
+  "words": {
+   "mean_acc": 0.623,
+   "mean_min_recall": 0.371,
+   "worst_cell_acc": 0.37,
+   "mean_parse_fail": 0.0
+  }
+ },
+ "why_no_model_specific_prompt": "letters-p2 is the best single format on the dev means and is the only format where Llama 3.1 has non-zero recall for all three labels on every task. It costs Gemma 4 (0.58 against 0.71 with words) and Mistral (0.52 against 0.59 with letters-p0), but every model except Mistral on Bangla stays above the majority baseline. Mistral Bangla is 0.33 to 0.40 in every format, so it is a model limitation that no prompt in this set fixes, and a model-specific prompt would not remove it.",
+ "known_biases_kept": [
+  "Llama 3.1 prefers letter A in letter formats and avoids contradiction in the word format; letters-p2 puts contradiction on A, which offsets the two biases instead of removing them",
+  "all models over-predict neutral on balanced dev data, most strongly Mistral and Qwen 7B on Bangla",
+  "Gemma 4 nearly never predicts contradiction on SNLI dev in any format"
+ ],
+ "model_roster_decision": {
+  "date": "2026-11-29",
+  "decision": "keep Llama 3.1 8B and Mistral 7B v0.3 in the grid as weak validators; no family swap",
+  "known_weak_cells_on_eval_smoke": {
+   "llama3.1-8b-q4": [
+    "mnli_en 0.44/0.40",
+    "xnli_bn 0.44/0.44"
+   ],
+   "mistral-7b-q4": [
+    "xnli_bn 0.34/0.32"
+   ]
+  },
+  "reporting": "flag these cells in results; weak and biased members are part of the committee question, not excluded"
+ },
+ "committee_rule": {
+  "specified_on": "2026-11-29, before the accuracy screen was run",
+  "membership": "every model stays in every run and every saved vote file; no model is dropped from data collection",
+  "accuracy_floor": "a model clears the floor on a task when the lower bound of the 95 percent Wilson interval of its accuracy on that task's 1,000 evaluation items is above 0.334, the majority-class baseline",
+  "floor_source_run": "accuracy screen: llamacpp b12835, GPU, one request at a time, 8192 context, cache prefix, settings v4, letters-p2, restart 0, run tag screen",
+  "primary_metrics": "per task, committee metrics (pairwise error correlation, Kish effective votes, majority vote accuracy) use only the models that clear the floor on that task",
+  "sensitivity_metrics": "the same metrics with all 9 models, flagged models marked",
+  "error_definition": "a vote is an error when the parsed label differs from the gold label; a parse failure counts as an error",
+  "phi": "Pearson correlation of the binary error indicators of two models over the same items (phi coefficient); undefined when a model has no errors or only errors on that task",
+  "kish_effective_votes": "n_eff = n / (1 + (n - 1) * rho_bar), rho_bar the mean off-diagonal phi of the committee, as in the design spec",
+  "english_committee": "mnli_en and snli_en; reported per task and pooled over both tasks (2,000 items)",
+  "gemma_builds": "gemma4-e4b-q4 and gemma4-e4b-q8 come from different conversion pipelines (imatrix Q4 with mixed attention precision, plain Q8 from a separate conversion) and are treated as two different builds, not as a quantization pair; they are excluded from any Q4 against Q8 comparison",
+  "same_weights_pairs": "qwen2.5-7b-q4 and qwen2.5-7b-q8, llama3.1-8b-q4 and llama3.1-8b-q8, mistral-7b-q4 and mistral-7b-q8 are the quantization pairs",
+  "tie_rule": {
+   "specified_on": "2026-11-29, after the accuracy screen and before any tie-broken committee result was computed",
+   "rule": "plurality vote; when two or more labels share the top count, choose among the tied labels the label voted for by the member with the highest dev accuracy among the members that voted for one of the tied labels",
+   "dev_accuracy": "per task, accuracy on that task's 150 data/dev items with letters-p2 on llamacpp b12835, GPU, c1x8192, cache prefix, settings v4 (results/dev_runs, config id suffix nli-itemfirst-v1-p2)",
+   "dev_accuracy_source_note": "the 5 Q4 models were run on dev during format selection; the 4 Q8 models were run on dev on 2026-11-29 with the same settings, at the user's request, only to supply this ranking",
+   "ranking_ties": "equal dev accuracy on the task is broken by the higher mean dev accuracy over the three tasks, then by roster order in harness/models.py",
+   "parse_failures": "a parse failure is an abstention, not a vote; when every member abstains the committee answer is an error",
+   "replaces": "the earlier screen report counted plurality ties as errors; that version stays in results/screen/screen_report.md"
+  },
+  "committee_size_curves": {
+   "random": "all subsets of size k when there are at most 200, otherwise 200 random subsets without repetition, seed 2027",
+   "best_first": "members ordered by per-task dev accuracy, ranking ties as in tie_rule",
+   "family_first": "the best member of each family by dev accuracy first, families ordered by that member's dev accuracy, then the remaining members by dev accuracy; families are qwen2.5 (7b q4, 7b q8, 14b q4), llama3.1, gemma4, mistral",
+   "headline": "odd k; even k reported separately",
+   "independence_null": "each member votes correct with its measured accuracy on the task and otherwise picks one of the two wrong labels uniformly; 10,000 draws per committee, seed 2027, same tie rule"
+  }
+ },
+ "consequence_for_study": "answer-position bias is shared across replicas of the same model and is part of what the committee correlation will measure; report the chosen mapping with the results",
+ "model_roster_added": {
+  "date": "2026-12-02",
+  "block": "I",
+  "status": "admitted on dev only after the screen",
+  "rule": "admit if mean English dev accuracy (mnli_en, snli_en) with letters-p2 is at least 0.75; no model removed",
+  "source": "results/grid/block_i.json",
+  "admitted": {
+   "phi4-14b-q4": {
+    "dev": {
+     "mnli_en": 0.84,
+     "snli_en": 0.7933,
+     "xnli_bn": 0.52,
+     "mean_english": 0.8166,
+     "parse_failures": 50
+    },
+    "runs": [
+     "screen r0",
+     "Block A r1",
+     "Block B ollama"
+    ],
+    "note": "about 9 percent parse failures on the eval items (272 of 3000 llama.cpp, 277 Ollama); parse failures abstain under the tie rule"
+   }
+  },
+  "not_admitted": {
+   "gemma3-12b-q4": {
+    "dev": {
+     "mnli_en": 0.76,
+     "snli_en": 0.6333,
+     "xnli_bn": 0.6467,
+     "mean_english": 0.6966,
+     "parse_failures": 0
+    },
+    "note": "text-only Ollama tag gemma3-12b-q4-text:test; no eval runs"
+   }
+  }
+ }
+}

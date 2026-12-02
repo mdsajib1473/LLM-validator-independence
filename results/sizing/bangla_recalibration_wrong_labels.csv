@@ -1,0 +1,61 @@
+build,task,gold,first_wrong,second_wrong,parse_failure
+qwen2.5-7b-q4,mnli_en (frozen),entailment,0.0471,0.9476,0.0052
+qwen2.5-7b-q4,mnli_en (frozen),neutral,0.2727,0.697,0.0303
+qwen2.5-7b-q4,mnli_en (frozen),contradiction,0.0035,0.993,0.0035
+qwen2.5-7b-q4,xnli_bn (original eval),entailment,0.0368,0.9603,0.0028
+qwen2.5-7b-q4,xnli_bn (original eval),neutral,0.36,0.6,0.04
+qwen2.5-7b-q4,xnli_bn (original eval),contradiction,0.0213,0.9768,0.0019
+qwen2.5-7b-q8,mnli_en (frozen),entailment,0.0754,0.9196,0.005
+qwen2.5-7b-q8,mnli_en (frozen),neutral,0.4286,0.5429,0.0286
+qwen2.5-7b-q8,mnli_en (frozen),contradiction,0.0046,0.9909,0.0046
+qwen2.5-7b-q8,xnli_bn (original eval),entailment,0.0616,0.9355,0.0029
+qwen2.5-7b-q8,xnli_bn (original eval),neutral,0.4545,0.5152,0.0303
+qwen2.5-7b-q8,xnli_bn (original eval),contradiction,0.0245,0.9733,0.0022
+qwen2.5-14b-q4,mnli_en (frozen),entailment,0.0299,0.9641,0.006
+qwen2.5-14b-q4,mnli_en (frozen),neutral,0.3659,0.6098,0.0244
+qwen2.5-14b-q4,mnli_en (frozen),contradiction,0.0519,0.9407,0.0074
+qwen2.5-14b-q4,xnli_bn (original eval),entailment,0.0353,0.9624,0.0024
+qwen2.5-14b-q4,xnli_bn (original eval),neutral,0.36,0.6,0.04
+qwen2.5-14b-q4,xnli_bn (original eval),contradiction,0.003,0.994,0.003
+llama3.1-8b-q4,mnli_en (frozen),entailment,0.4162,0.5784,0.0054
+llama3.1-8b-q4,mnli_en (frozen),neutral,0.2731,0.7247,0.0022
+llama3.1-8b-q4,mnli_en (frozen),contradiction,0.6732,0.3203,0.0065
+llama3.1-8b-q4,xnli_bn (original eval),entailment,0.0687,0.883,0.0483
+llama3.1-8b-q4,xnli_bn (original eval),neutral,0.2108,0.6682,0.1211
+llama3.1-8b-q4,xnli_bn (original eval),contradiction,0.3208,0.5795,0.0997
+llama3.1-8b-q8,mnli_en (frozen),entailment,0.4405,0.5574,0.0021
+llama3.1-8b-q8,mnli_en (frozen),neutral,0.8006,0.1961,0.0032
+llama3.1-8b-q8,mnli_en (frozen),contradiction,0.0704,0.9155,0.0141
+llama3.1-8b-q8,xnli_bn (original eval),entailment,0.0652,0.9332,0.0016
+llama3.1-8b-q8,xnli_bn (original eval),neutral,0.791,0.1343,0.0746
+llama3.1-8b-q8,xnli_bn (original eval),contradiction,0.0155,0.9814,0.0031
+gemma4-e4b-q4,mnli_en (frozen),entailment,0.0037,0.9925,0.0037
+gemma4-e4b-q4,mnli_en (frozen),neutral,0.0638,0.9149,0.0213
+gemma4-e4b-q4,mnli_en (frozen),contradiction,0.0021,0.9958,0.0021
+gemma4-e4b-q4,xnli_bn (original eval),entailment,0.0295,0.9672,0.0033
+gemma4-e4b-q4,xnli_bn (original eval),neutral,0.0732,0.9024,0.0244
+gemma4-e4b-q4,xnli_bn (original eval),contradiction,0.0061,0.9919,0.002
+gemma4-e4b-q8,mnli_en (frozen),entailment,0.0046,0.9816,0.0138
+gemma4-e4b-q8,mnli_en (frozen),neutral,0.082,0.9016,0.0164
+gemma4-e4b-q8,mnli_en (frozen),contradiction,0.0066,0.9912,0.0022
+gemma4-e4b-q8,xnli_bn (original eval),entailment,0.026,0.9703,0.0037
+gemma4-e4b-q8,xnli_bn (original eval),neutral,0.0545,0.9273,0.0182
+gemma4-e4b-q8,xnli_bn (original eval),contradiction,0.0144,0.9836,0.0021
+mistral-7b-q4,mnli_en (frozen),entailment,0.3911,0.6069,0.0019
+mistral-7b-q4,mnli_en (frozen),neutral,0.8531,0.1412,0.0056
+mistral-7b-q4,mnli_en (frozen),contradiction,0.0062,0.9876,0.0062
+mistral-7b-q4,xnli_bn (original eval),entailment,0.1213,0.8772,0.0016
+mistral-7b-q4,xnli_bn (original eval),neutral,0.907,0.0698,0.0233
+mistral-7b-q4,xnli_bn (original eval),contradiction,0.0018,0.9964,0.0018
+mistral-7b-q8,mnli_en (frozen),entailment,0.1712,0.827,0.0018
+mistral-7b-q8,mnli_en (frozen),neutral,0.7391,0.2464,0.0145
+mistral-7b-q8,mnli_en (frozen),contradiction,0.0037,0.9927,0.0037
+mistral-7b-q8,xnli_bn (original eval),entailment,0.0108,0.9877,0.0015
+mistral-7b-q8,xnli_bn (original eval),neutral,0.2,0.6,0.2
+mistral-7b-q8,xnli_bn (original eval),contradiction,0.0015,0.9969,0.0015
+phi4-14b-q4,mnli_en (frozen),entailment,0.0476,0.9048,0.0476
+phi4-14b-q4,mnli_en (frozen),neutral,0.2519,0.7405,0.0076
+phi4-14b-q4,mnli_en (frozen),contradiction,0.0275,0.9633,0.0092
+phi4-14b-q4,xnli_bn (original eval),entailment,0.0385,0.3103,0.6511
+phi4-14b-q4,xnli_bn (original eval),neutral,0.1736,0.1074,0.719
+phi4-14b-q4,xnli_bn (original eval),contradiction,0.0091,0.5831,0.4079

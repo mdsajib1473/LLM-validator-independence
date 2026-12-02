@@ -1,0 +1,38 @@
+estimate ref qwen2.5-7b-q4 142 s
+estimate ref qwen2.5-7b-q8 142 s
+estimate ref qwen2.5-14b-q4 281 s
+estimate ollama qwen2.5-14b-q4 292 s
+estimate fa_off qwen2.5-14b-q4 299 s
+estimate ubatch512 qwen2.5-14b-q4 282 s
+estimate c4x3072 qwen2.5-14b-q4 247 s
+estimate ref llama3.1-8b-q4 168 s
+estimate ollama llama3.1-8b-q4 181 s
+estimate fa_off llama3.1-8b-q4 173 s
+estimate ubatch512 llama3.1-8b-q4 166 s
+estimate c4x3072 llama3.1-8b-q4 141 s
+estimate ref llama3.1-8b-q8 188 s
+estimate ref gemma4-e4b-q4 112 s
+estimate ref gemma4-e4b-q8 118 s
+estimate ref mistral-7b-q4 180 s
+estimate ref mistral-7b-q8 200 s
+estimate ref phi4-14b-q4 295 s
+estimated total 1.00 h for 18 runs of 1000 Bangla items, one third of the measured first confirmation runs
+ref qwen2.5-7b-q4 169.9 0 qwen2.5-7b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.556
+ref qwen2.5-7b-q8 165.9 0 qwen2.5-7b-q8__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.600
+ref qwen2.5-14b-q4 385.1 0 qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.609
+ollama qwen2.5-14b-q4 402.1 0 qwen2.5-14b-q4__ollama__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.612
+fa_off qwen2.5-14b-q4 415.3 0 qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2-faoff items=1000 parse_fail=0 acc=0.612
+ubatch512 qwen2.5-14b-q4 386.3 0 qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2-ub512 items=1000 parse_fail=0 acc=0.609
+c4x3072 qwen2.5-14b-q4 338.4 0 qwen2.5-14b-q4__llamacpp__gpu__c4x3072__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.611
+ref llama3.1-8b-q4 216.3 0 llama3.1-8b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=27 acc=0.530
+ollama llama3.1-8b-q4 233.5 0 llama3.1-8b-q4__ollama__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=27 acc=0.523
+fa_off llama3.1-8b-q4 232.5 0 llama3.1-8b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2-faoff items=1000 parse_fail=19 acc=0.537
+ubatch512 llama3.1-8b-q4 213.4 0 llama3.1-8b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2-ub512 items=1000 parse_fail=27 acc=0.530
+c4x3072 llama3.1-8b-q4 189.6 0 llama3.1-8b-q4__llamacpp__gpu__c4x3072__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=23 acc=0.526
+ref llama3.1-8b-q8 243.5 0 llama3.1-8b-q8__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=4 acc=0.504
+ref gemma4-e4b-q4 102.3 0 gemma4-e4b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.562
+ref gemma4-e4b-q8 111.5 0 gemma4-e4b-q8__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.580
+ref mistral-7b-q4 211.6 0 mistral-7b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.395
+ref mistral-7b-q8 233.6 0 mistral-7b-q8__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=0 acc=0.348
+ref phi4-14b-q4 390.9 0 phi4-14b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__confirm2 items=1000 parse_fail=251 acc=0.538
+confirm runs done

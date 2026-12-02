@@ -1,0 +1,4 @@
+rule,mae_snli_en,mae_xnli_bn,mae_le_0_05_both_tests,below_r1_both_tests,usable
+R1,0.2558,0.3511,False,n/a (baseline),False
+R2,0.2063,0.1896,False,True,False
+R3,0.099,0.164,False,True,False

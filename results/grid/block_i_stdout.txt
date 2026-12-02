@@ -1,0 +1,8 @@
+I-preflight phi4-14b-q4 51.3 0   out lc ['A. Entail', 'B. Neutral:', 'B\n\nThe premise', 'B. Neutral:', 'C. Contrad', 'B. Neutral:', 'A\n\nThe premise', 'A. Entail'] ol ['A. Entail', 'B. Neutral:', 'B\n\nThe premise', 'B. Neutral:', 'C. Contrad', 'B. Neutral:', 'A\n\nThe premise', 'A\n\nThe premise']
+I-dev phi4-14b-q4 130.7 0 phi4-14b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=50 acc=0.718
+I-preflight gemma3-12b-q4 39.9 0   out lc ['A', 'A\n', 'B\n', 'B\n', 'C', 'B\n', 'B\n', 'B\n'] ol ['A', 'A\n', 'B\n', 'B\n', 'C', 'B\n', 'B\n', 'B\n']
+I-dev gemma3-12b-q4 109.1 0 gemma3-12b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.680
+I-screen phi4-14b-q4 885.0 0 phi4-14b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2__screen items=3000 parse_fail=272 acc=0.711
+I-A phi4-14b-q4 883.6 0 phi4-14b-q4__llamacpp__gpu__c1x8192__r1__cache-prefix__v4__nli-itemfirst-v1-p2__grid items=3000 parse_fail=272 acc=0.711
+I-B phi4-14b-q4 902.0 0 phi4-14b-q4__ollama__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2__grid items=3000 parse_fail=277 acc=0.708
+block I done

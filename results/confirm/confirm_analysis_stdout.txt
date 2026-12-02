@@ -1,0 +1,77 @@
+confirm with_phi4 replicas 2
+confirm with_phi4 replicas 3
+confirm with_phi4 replicas 4
+confirm with_phi4 replicas 5
+confirm with_phi4 same_family 2
+confirm with_phi4 same_family 3
+confirm with_phi4 cross_family 2
+confirm with_phi4 cross_family 3
+confirm with_phi4 cross_family 4
+confirm with_phi4 cross_family 5
+confirm with_phi4 mixed 3
+confirm with_phi4 mixed 4
+confirm with_phi4 mixed 5
+confirm with_phi4 mixed 6
+confirm with_phi4 mixed 7
+confirm with_phi4 mixed 8
+confirm with_phi4 mixed 9
+boot with_phi4 mnli_en
+boot with_phi4 snli_en
+boot with_phi4 xnli_bn
+orig with_phi4 replicas 3
+orig with_phi4 replicas 4
+orig with_phi4 replicas 5
+orig with_phi4 same_family 3
+orig with_phi4 cross_family 3
+orig with_phi4 cross_family 4
+orig with_phi4 cross_family 5
+orig with_phi4 mixed 3
+orig with_phi4 mixed 4
+orig with_phi4 mixed 5
+boot with_phi4 mnli_en
+boot with_phi4 snli_en
+boot with_phi4 xnli_bn
+confirm no_phi4 replicas 2
+confirm no_phi4 replicas 3
+confirm no_phi4 replicas 4
+confirm no_phi4 replicas 5
+confirm no_phi4 same_family 2
+confirm no_phi4 same_family 3
+confirm no_phi4 cross_family 2
+confirm no_phi4 cross_family 3
+confirm no_phi4 cross_family 4
+confirm no_phi4 mixed 3
+confirm no_phi4 mixed 4
+confirm no_phi4 mixed 5
+confirm no_phi4 mixed 6
+confirm no_phi4 mixed 7
+confirm no_phi4 mixed 8
+confirm no_phi4 mixed 9
+boot no_phi4 xnli_bn
+orig no_phi4 replicas 3
+orig no_phi4 replicas 4
+orig no_phi4 replicas 5
+orig no_phi4 same_family 3
+orig no_phi4 cross_family 3
+orig no_phi4 cross_family 4
+orig no_phi4 mixed 3
+orig no_phi4 mixed 4
+orig no_phi4 mixed 5
+boot no_phi4 xnli_bn
+mnli_en R1 A 0.1707 B 0.1715 failure
+mnli_en R2 A 0.2124 B 0.2125 failure
+mnli_en R3 A 0.0555 B 0.0555 failure
+mnli_en R4 A 0.0132 B 0.0129 success
+snli_en R1 A 0.1984 B 0.2025 failure
+snli_en R2 A 0.2204 B 0.2212 failure
+snli_en R3 A 0.0819 B 0.0837 failure
+snli_en R4 A 0.0453 B 0.0478 success
+xnli_bn R1 A 0.2890 B 0.2892 failure
+xnli_bn R2 A 0.2038 B 0.2030 failure
+xnli_bn R3 A 0.1515 B 0.1510 failure
+xnli_bn R4 A 0.0683 B 0.0698 failure
+xnli_bn (no phi4) R1 A 0.3120 B 0.3123 failure
+xnli_bn (no phi4) R2 A 0.2127 B 0.2121 failure
+xnli_bn (no phi4) R3 A 0.1710 B 0.1707 failure
+xnli_bn (no phi4) R4 A 0.0896 B 0.0922 failure
+overall {'R1': {'with_phi4': False, 'no_phi4': False}, 'R2': {'with_phi4': False, 'no_phi4': False}, 'R3': {'with_phi4': False, 'no_phi4': False}, 'R4': {'with_phi4': False, 'no_phi4': False}}

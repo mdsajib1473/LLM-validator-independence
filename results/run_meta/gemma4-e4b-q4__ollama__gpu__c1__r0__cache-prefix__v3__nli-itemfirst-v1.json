@@ -1,0 +1,133 @@
+{
+ "config_id": "gemma4-e4b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1",
+ "model": "gemma4-e4b-q4",
+ "model_info": {
+  "family": "gemma4",
+  "size": "E4B",
+  "quant": "Q4_K_M",
+  "ollama_tag": "gemma4-e4b-q4-text:test",
+  "digest": "370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c"
+ },
+ "gguf_path": "C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+ "runtime": "ollama",
+ "runtime_build": "0.40.2",
+ "hardware": "gpu",
+ "concurrency": 1,
+ "restart": 0,
+ "cache_mode": "prefix",
+ "cache_setting": {
+  "env": {
+   "LLAMA_ARG_CACHE_RAM": 0
+  },
+  "note": "Ollama runner always sends cached prompts to its slot; host cache disabled through LLAMA_ARG_CACHE_RAM=0"
+ },
+ "settings": {
+  "settings_version": "v3",
+  "ctx_per_slot": {
+   "1": 8192,
+   "4": 3072
+  },
+  "ctx_per_slot_note": "4 slots x 8192 does not fit qwen2.5-14b-q4 (8148 MiB weights + 6144 MiB KV + 258 MiB compute, 3.4 GB spilled to shared memory); 4 x 4096 needs about 11.5 GB; 4 x 3072 fits all 9 models on both runtimes with no spill",
+  "load_mode": "none",
+  "load_mode_note": "Ollama 0.40.2 disables mmap for its llama-server (load_mode = none); upstream set to the same",
+  "log_verbosity": 4,
+  "n_gpu_layers": 999,
+  "flash_attn": "on",
+  "batch": 1024,
+  "ubatch": 1024,
+  "threads": 8,
+  "kv_cache_type": "f16",
+  "fit": "off",
+  "keep": 4,
+  "seed": 42,
+  "temperature": 0.0,
+  "top_k": 1,
+  "max_tokens": 4,
+  "top_logprobs": 5,
+  "default_cache_mode": "prefix",
+  "cache_modes": {
+   "prefix": {
+    "description": "slot prefix reuse on, host RAM prompt cache off; identical on both runtimes",
+    "llamacpp": {
+     "cache_prompt": true,
+     "cache_ram_mib": 0,
+     "cache_reuse": 0
+    },
+    "ollama": {
+     "env": {
+      "LLAMA_ARG_CACHE_RAM": 0
+     },
+     "note": "Ollama runner always sends cached prompts to its slot; host cache disabled through LLAMA_ARG_CACHE_RAM=0"
+    }
+   },
+   "off": {
+    "description": "no prompt reuse at all; side experiment",
+    "llamacpp": {
+     "cache_prompt": false,
+     "cache_ram_mib": 0,
+     "cache_reuse": 0
+    },
+    "ollama": null
+   },
+   "full": {
+    "description": "slot prefix reuse on and host RAM prompt cache at llama.cpp default 8192 MiB; side experiment",
+    "llamacpp": {
+     "cache_prompt": true,
+     "cache_ram_mib": 8192,
+     "cache_reuse": 0
+    },
+    "ollama": {
+     "env": {
+      "LLAMA_ARG_CACHE_RAM": 8192
+     }
+    }
+   }
+  },
+  "llamacpp": {
+   "port": 8091,
+   "kv_unified": false
+  },
+  "ollama": {
+   "port": 11500
+  }
+ },
+ "prompt_version": "nli-itemfirst-v1",
+ "template_sha256": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5",
+ "bos_stripped_from_render": true,
+ "server_cmdline": [
+  "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c --port 50785 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+ ],
+ "server_log": "C:\\Projects\\BlockSys 2027\\results\\server_logs\\ollama_gemma4-e4b-q4_gemma4-e4b-q4__ollama__gpu__c1__r0__cache-prefix__v3__nli-itemfirst-v1.log",
+ "ready_s": 6.435780763626099,
+ "gpu_before": {
+  "used_mib": 876,
+  "total_mib": 12288
+ },
+ "gpu_loaded": {
+  "used_mib": 4436,
+  "total_mib": 12288
+ },
+ "started": "2026-11-29T04:50:11",
+ "gpu_after": {
+  "used_mib": 4459,
+  "total_mib": 12288
+ },
+ "load_fit": {
+  "layers_offloaded": "43/43",
+  "buffers_mib": {
+   "CUDA0_model": 3018.87,
+   "CUDA_Host_model": 2730.0,
+   "CUDA_Host_output": 1.0,
+   "CUDA0_KV": 188.0,
+   "CUDA0_compute": 221.04,
+   "CUDA_Host_compute": 81.04
+  },
+  "cuda0_required_mib": 3427.9,
+  "host_model_buffer_mib": 2730.0,
+  "dedicated_mib": 3552,
+  "shared_mib": 2892,
+  "spill_suspected": false
+ },
+ "finished": "2026-11-29T04:50:36",
+ "n_items": 150
+}

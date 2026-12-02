@@ -1,0 +1,17 @@
+roster,task,role,rule,cells,mae,ci_lo,ci_hi,mae_wrong_accept,mae_no_quorum
+with_phi4,mnli_en,fit,R1,127,0.2437,0.2364,0.251,0.1728,0.3146
+with_phi4,mnli_en,fit,R2,127,0.2032,0.1997,0.209,0.2868,0.1195
+with_phi4,mnli_en,fit,R3,127,0.084,0.0781,0.0926,0.0866,0.0815
+with_phi4,mnli_en,fit,R4,127,0.0142,0.0103,0.0228,0.0134,0.0149
+with_phi4,snli_en,test,R1,127,0.2558,0.2469,0.2641,0.1838,0.3277
+with_phi4,snli_en,test,R2,127,0.2063,0.2032,0.212,0.2897,0.1228
+with_phi4,snli_en,test,R3,127,0.099,0.0913,0.1086,0.0995,0.0984
+with_phi4,snli_en,test,R4,127,0.0348,0.0286,0.0441,0.03,0.0396
+with_phi4,xnli_bn,test,R1,127,0.3511,0.3415,0.3625,0.2574,0.4449
+with_phi4,xnli_bn,test,R2,127,0.1896,0.1834,0.1964,0.2518,0.1275
+with_phi4,xnli_bn,test,R3,127,0.164,0.1562,0.175,0.1527,0.1752
+with_phi4,xnli_bn,test,R4,127,0.048,0.0425,0.058,0.0383,0.0578
+no_phi4,xnli_bn,test,R1,119,0.3739,0.3641,0.3856,0.2769,0.4709
+no_phi4,xnli_bn,test,R2,119,0.196,0.1904,0.2025,0.2587,0.1333
+no_phi4,xnli_bn,test,R3,119,0.1809,0.1732,0.1922,0.1698,0.192
+no_phi4,xnli_bn,test,R4,119,0.0643,0.0591,0.075,0.0532,0.0753

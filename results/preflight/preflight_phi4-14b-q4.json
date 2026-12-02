@@ -1,0 +1,261 @@
+{
+ "phi4-14b-q4": {
+  "model": "phi4-14b-q4",
+  "template_match_llamacpp_jinja_bos_stripped": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "bos_text": "<|endoftext|>",
+  "tok_first3": {
+   "rendered_add_special": [
+    [
+     100264,
+     "<|im_start|>"
+    ],
+    [
+     882,
+     "user"
+    ],
+    [
+     100266,
+     "<|im_sep|>"
+    ]
+   ],
+   "rendered_no_special": [
+    [
+     100264,
+     "<|im_start|>"
+    ],
+    [
+     882,
+     "user"
+    ],
+    [
+     100266,
+     "<|im_sep|>"
+    ]
+   ],
+   "bos_stripped_add_special": [
+    [
+     100264,
+     "<|im_start|>"
+    ],
+    [
+     882,
+     "user"
+    ],
+    [
+     100266,
+     "<|im_sep|>"
+    ]
+   ]
+  },
+  "answer_tokens_after_prompt": {
+   "A": [
+    [
+     32,
+     "A"
+    ]
+   ],
+   "B": [
+    [
+     33,
+     "B"
+    ]
+   ],
+   "C": [
+    [
+     34,
+     "C"
+    ]
+   ]
+  },
+  "double_bos_if_not_stripped": false,
+  "llamacpp_cache_probe": {
+   "same_prompt_twice": [
+    [
+     106,
+     6
+    ],
+    [
+     106,
+     105
+    ]
+   ],
+   "earlier_item_again": [
+    105,
+    6
+   ],
+   "unseen_item": [
+    131,
+    6
+   ]
+  },
+  "llamacpp_cmdline": [
+   "C:\\Projects\\BlockSys 2027\\tools\\llama.cpp-b12835-cuda13.5\\llama-server.exe -m C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-fd7b6731c33c57f61767612f56517460ec2d1e2e5a3f0163e0eb3d8d8cb5df20 -c 8192 -np 1 -ngl 999 -fa on -b 1024 -ub 1024 -t 8 -tb 8 -ctk f16 -ctv f16 --host 127.0.0.1 --port 8091 --no-webui --no-jinja --chat-template chatml --seed 42 --metrics --slots --fit off --context-shift --keep 4 --cache-ram 0 --cache-reuse 0 --no-kv-unified --load-mode none --log-verbosity 4"
+  ],
+  "ollama_runner_cmdline": [
+   "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\ADMIN\\.ollama\\models\\blobs\\sha256-fd7b6731c33c57f61767612f56517460ec2d1e2e5a3f0163e0eb3d8d8cb5df20 --port 51209 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --cache-type-k f16 --cache-type-v f16 --flash-attn on -b 1024 -ub 1024 -ngl 999 -t 8 --context-shift --keep 4"
+  ],
+  "ollama_cache_probe": {
+   "same_prompt_twice": [
+    [
+     106,
+     6
+    ],
+    [
+     106,
+     105
+    ]
+   ],
+   "earlier_item_again": [
+    105,
+    6
+   ],
+   "unseen_item": [
+    131,
+    6
+   ]
+  },
+  "cached_tokens_llamacpp": [
+   0,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   10,
+   7,
+   6,
+   6,
+   6,
+   7,
+   7,
+   10,
+   7,
+   7
+  ],
+  "cached_tokens_ollama": [
+   0,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   10,
+   7,
+   6,
+   6,
+   6,
+   7,
+   7,
+   10,
+   7,
+   7
+  ],
+  "cached_match": 20,
+  "prompt_tokens_llamacpp": [
+   106,
+   105,
+   94,
+   116,
+   123,
+   101,
+   115,
+   118,
+   106,
+   109,
+   117,
+   99,
+   105,
+   97,
+   228,
+   361,
+   329,
+   186,
+   166,
+   182
+  ],
+  "prompt_tokens_ollama": [
+   106,
+   105,
+   94,
+   116,
+   123,
+   101,
+   115,
+   118,
+   106,
+   109,
+   117,
+   99,
+   105,
+   97,
+   228,
+   361,
+   329,
+   186,
+   166,
+   182
+  ],
+  "token_count_match": 20,
+  "outputs_llamacpp": [
+   "A. Entail",
+   "B. Neutral:",
+   "B\n\nThe premise",
+   "B. Neutral:",
+   "C. Contrad",
+   "B. Neutral:",
+   "A\n\nThe premise",
+   "A. Entail",
+   "A\n\nThe premise",
+   "B. Neutral:",
+   "B. Neutral:",
+   "C. Contrad",
+   "B. Neutral:",
+   "A\n\nThe premise",
+   "C. Contrad",
+   "A\n\nThe premise",
+   "A\n\nThe premise",
+   "B. Neutral:",
+   "B. Neutral:",
+   "To determine the relationship"
+  ],
+  "outputs_ollama": [
+   "A. Entail",
+   "B. Neutral:",
+   "B\n\nThe premise",
+   "B. Neutral:",
+   "C. Contrad",
+   "B. Neutral:",
+   "A\n\nThe premise",
+   "A\n\nThe premise",
+   "A\n\nThe premise",
+   "B\n\nThe premise",
+   "B. Neutral:",
+   "C. Contrad",
+   "B. Neutral:",
+   "A\n\nThe premise",
+   "C. Contrad",
+   "A\n\nThe premise",
+   "A\n\nThe premise",
+   "B. Neutral:",
+   "B. Neutral:",
+   "To determine the relationship"
+  ],
+  "ollama_thinking_fields": [],
+  "outputs_match": 18,
+  "thinking_marker_in_output": false
+ }
+}

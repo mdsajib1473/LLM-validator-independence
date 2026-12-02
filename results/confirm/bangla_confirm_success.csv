@@ -1,0 +1,7 @@
+roster,phi4_parse_failures,variant,primary,R1,R2,R3,R4,R4-bn,R4-bn ci_lo,R4-bn ci_hi,le_0_05,below_all_others,success,mixed_R4-bn,mixed_R4
+with_phi4,abstain,A,True,0.2875,0.2054,0.1481,0.0663,0.0393,0.029,0.0523,True,True,True,0.0523,0.093
+with_phi4,abstain,B,True,0.2874,0.2059,0.1489,0.0683,0.0402,0.0308,0.0529,True,True,True,0.0542,0.0945
+no_phi4,abstain,A,True,0.3103,0.2139,0.1672,0.087,0.0401,0.0298,0.0528,True,True,True,0.0533,0.1213
+no_phi4,abstain,B,True,0.3102,0.2145,0.1681,0.0892,0.0412,0.0318,0.0537,True,True,True,0.0557,0.1231
+with_phi4,error,A,False,0.3077,0.2129,0.1692,0.0861,0.0408,0.0299,0.0538,True,True,True,0.0536,0.1166
+with_phi4,error,B,False,0.3076,0.2134,0.1701,0.0882,0.0414,0.0317,0.054,True,True,True,0.0552,0.1182

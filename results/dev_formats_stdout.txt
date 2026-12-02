@@ -1,0 +1,40 @@
+qwen2.5-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1 items=450 parse_fail=0 acc=0.667
+qwen2.5-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p1 items=450 parse_fail=0 acc=0.656
+qwen2.5-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.724
+qwen2.5-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-words-v1 items=450 parse_fail=0 acc=0.711
+qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1 items=450 parse_fail=0 acc=0.771
+qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p1 items=450 parse_fail=0 acc=0.833
+qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.780
+qwen2.5-14b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-words-v1 items=450 parse_fail=0 acc=0.778
+llama3.1-8b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1 items=450 parse_fail=4 acc=0.416
+llama3.1-8b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p1 items=450 parse_fail=8 acc=0.427
+llama3.1-8b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=5 acc=0.624
+llama3.1-8b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-words-v1 items=450 parse_fail=0 acc=0.420
+gemma4-e4b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1 items=450 parse_fail=0 acc=0.644
+gemma4-e4b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p1 items=450 parse_fail=0 acc=0.704
+gemma4-e4b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.582
+gemma4-e4b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-words-v1 items=450 parse_fail=0 acc=0.711
+mistral-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1 items=450 parse_fail=0 acc=0.591
+mistral-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p1 items=450 parse_fail=0 acc=0.398
+mistral-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-v1-p2 items=450 parse_fail=0 acc=0.522
+mistral-7b-q4__llamacpp__gpu__c1x8192__r0__cache-prefix__v4__nli-itemfirst-words-v1 items=450 parse_fail=0 acc=0.498
+qwen2.5-7b-q4    letters-p0  acc 0.667 minrecall 0.39 pf 0.000 maxshare 0.65 dist {'entailment': 99, 'neutral': 292, 'contradiction': 59, 'PARSE_FAIL': 0}
+qwen2.5-7b-q4    letters-p1  acc 0.656 minrecall 0.43 pf 0.000 maxshare 0.67 dist {'entailment': 83, 'neutral': 301, 'contradiction': 66, 'PARSE_FAIL': 0}
+qwen2.5-7b-q4    letters-p2  acc 0.724 minrecall 0.47 pf 0.000 maxshare 0.58 dist {'entailment': 118, 'neutral': 260, 'contradiction': 72, 'PARSE_FAIL': 0}
+qwen2.5-7b-q4    words       acc 0.711 minrecall 0.52 pf 0.000 maxshare 0.61 dist {'entailment': 95, 'neutral': 276, 'contradiction': 79, 'PARSE_FAIL': 0}
+qwen2.5-14b-q4   letters-p0  acc 0.771 minrecall 0.57 pf 0.000 maxshare 0.52 dist {'entailment': 86, 'neutral': 236, 'contradiction': 128, 'PARSE_FAIL': 0}
+qwen2.5-14b-q4   letters-p1  acc 0.833 minrecall 0.71 pf 0.000 maxshare 0.44 dist {'entailment': 112, 'neutral': 197, 'contradiction': 141, 'PARSE_FAIL': 0}
+qwen2.5-14b-q4   letters-p2  acc 0.780 minrecall 0.65 pf 0.000 maxshare 0.53 dist {'entailment': 99, 'neutral': 240, 'contradiction': 111, 'PARSE_FAIL': 0}
+qwen2.5-14b-q4   words       acc 0.778 minrecall 0.67 pf 0.000 maxshare 0.54 dist {'entailment': 102, 'neutral': 244, 'contradiction': 104, 'PARSE_FAIL': 0}
+llama3.1-8b-q4   letters-p0  acc 0.416 minrecall 0.05 pf 0.009 maxshare 0.65 dist {'entailment': 293, 'neutral': 145, 'contradiction': 8, 'PARSE_FAIL': 4}
+llama3.1-8b-q4   letters-p1  acc 0.427 minrecall 0.21 pf 0.018 maxshare 0.73 dist {'entailment': 61, 'neutral': 330, 'contradiction': 51, 'PARSE_FAIL': 8}
+llama3.1-8b-q4   letters-p2  acc 0.624 minrecall 0.49 pf 0.011 maxshare 0.40 dist {'entailment': 178, 'neutral': 143, 'contradiction': 124, 'PARSE_FAIL': 5}
+llama3.1-8b-q4   words       acc 0.420 minrecall 0.01 pf 0.000 maxshare 0.73 dist {'entailment': 121, 'neutral': 327, 'contradiction': 2, 'PARSE_FAIL': 0}
+gemma4-e4b-q4    letters-p0  acc 0.644 minrecall 0.43 pf 0.000 maxshare 0.66 dist {'entailment': 89, 'neutral': 295, 'contradiction': 66, 'PARSE_FAIL': 0}
+gemma4-e4b-q4    letters-p1  acc 0.704 minrecall 0.45 pf 0.000 maxshare 0.50 dist {'entailment': 154, 'neutral': 225, 'contradiction': 71, 'PARSE_FAIL': 0}
+gemma4-e4b-q4    letters-p2  acc 0.582 minrecall 0.25 pf 0.000 maxshare 0.70 dist {'entailment': 95, 'neutral': 317, 'contradiction': 38, 'PARSE_FAIL': 0}
+gemma4-e4b-q4    words       acc 0.711 minrecall 0.50 pf 0.000 maxshare 0.57 dist {'entailment': 117, 'neutral': 255, 'contradiction': 78, 'PARSE_FAIL': 0}
+mistral-7b-q4    letters-p0  acc 0.591 minrecall 0.33 pf 0.000 maxshare 0.69 dist {'entailment': 53, 'neutral': 310, 'contradiction': 87, 'PARSE_FAIL': 0}
+mistral-7b-q4    letters-p1  acc 0.398 minrecall 0.00 pf 0.000 maxshare 0.92 dist {'entailment': 0, 'neutral': 414, 'contradiction': 36, 'PARSE_FAIL': 0}
+mistral-7b-q4    letters-p2  acc 0.522 minrecall 0.21 pf 0.000 maxshare 0.71 dist {'entailment': 35, 'neutral': 320, 'contradiction': 95, 'PARSE_FAIL': 0}
+mistral-7b-q4    words       acc 0.498 minrecall 0.21 pf 0.000 maxshare 0.74 dist {'entailment': 87, 'neutral': 331, 'contradiction': 32, 'PARSE_FAIL': 0}

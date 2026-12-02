@@ -1,0 +1,36 @@
+check,expected,got,match
+frozen R4 variant A on fresh mnli_en vs confirmation report,0.0132,0.0132,True
+frozen R1 variant A on fresh mnli_en vs confirmation report,0.1707,0.1707,True
+frozen R2 variant A on fresh mnli_en vs confirmation report,0.2124,0.2124,True
+frozen R3 variant A on fresh mnli_en vs confirmation report,0.0555,0.0555,True
+frozen R4 variant A on fresh xnli_bn vs confirmation report,0.0683,0.0683,True
+frozen R1 variant A on fresh xnli_bn vs confirmation report,0.289,0.289,True
+frozen R2 variant A on fresh xnli_bn vs confirmation report,0.2038,0.2038,True
+frozen R3 variant A on fresh xnli_bn vs confirmation report,0.1515,0.1515,True
+frozen R4 variant A on fresh xnli_bn (no phi4) vs confirmation report,0.0896,0.0896,True
+frozen R1 variant A on fresh xnli_bn (no phi4) vs confirmation report,0.312,0.312,True
+frozen R2 variant A on fresh xnli_bn (no phi4) vs confirmation report,0.2127,0.2127,True
+frozen R3 variant A on fresh xnli_bn (no phi4) vs confirmation report,0.171,0.171,True
+frozen R4 variant B on fresh mnli_en vs confirmation report,0.0129,0.0129,True
+frozen R1 variant B on fresh mnli_en vs confirmation report,0.1715,0.1715,True
+frozen R2 variant B on fresh mnli_en vs confirmation report,0.2125,0.2125,True
+frozen R3 variant B on fresh mnli_en vs confirmation report,0.0555,0.0555,True
+frozen R4 variant B on fresh xnli_bn vs confirmation report,0.0698,0.0698,True
+frozen R1 variant B on fresh xnli_bn vs confirmation report,0.2892,0.2892,True
+frozen R2 variant B on fresh xnli_bn vs confirmation report,0.203,0.203,True
+frozen R3 variant B on fresh xnli_bn vs confirmation report,0.151,0.151,True
+frozen R4 variant B on fresh xnli_bn (no phi4) vs confirmation report,0.0922,0.0922,True
+frozen R1 variant B on fresh xnli_bn (no phi4) vs confirmation report,0.3123,0.3123,True
+frozen R2 variant B on fresh xnli_bn (no phi4) vs confirmation report,0.2121,0.2121,True
+frozen R3 variant B on fresh xnli_bn (no phi4) vs confirmation report,0.1707,0.1707,True
+"frozen R1 in-sample on original xnli_bn, with_phi4, vs exploratory report",0.3511,0.3511,True
+"frozen R2 in-sample on original xnli_bn, with_phi4, vs exploratory report",0.1896,0.1896,True
+"frozen R3 in-sample on original xnli_bn, with_phi4, vs exploratory report",0.164,0.164,True
+"frozen R4 in-sample on original xnli_bn, with_phi4, vs exploratory report",0.048,0.048,True
+"R4-bn in-sample on original xnli_bn, with_phi4 (no earlier number exists; must be below frozen R4 in-sample)",0.048,0.0304,True
+"frozen R1 in-sample on original xnli_bn, no_phi4, vs exploratory report",0.3739,0.3739,True
+"frozen R2 in-sample on original xnli_bn, no_phi4, vs exploratory report",0.196,0.196,True
+"frozen R3 in-sample on original xnli_bn, no_phi4, vs exploratory report",0.1809,0.1809,True
+"frozen R4 in-sample on original xnli_bn, no_phi4, vs exploratory report",0.0643,0.0643,True
+"R4-bn in-sample on original xnli_bn, no_phi4 (no earlier number exists; must be below frozen R4 in-sample)",0.0643,0.0323,True
+MNLI wrong-label distributions recomputed from the original runs vs frozen fit file (max abs diff),0.0,0.0,True

@@ -1,0 +1,36 @@
+{
+ "seed": 2029,
+ "n_target": 1000,
+ "n": 1000,
+ "labels": [
+  "entailment",
+  "neutral",
+  "contradiction"
+ ],
+ "task": "xnli_bn",
+ "source": "XNLI Bangla test, same source split as data/eval",
+ "disjoint_from": [
+  "data\\eval\\mnli_en.jsonl",
+  "data\\eval\\snli_en.jsonl",
+  "data\\eval\\xnli_bn.jsonl",
+  "data\\dev\\mnli_en.jsonl",
+  "data\\dev\\snli_en.jsonl",
+  "data\\dev\\xnli_bn.jsonl",
+  "data\\confirm\\mnli_en.jsonl",
+  "data\\confirm\\snli_en.jsonl",
+  "data\\confirm\\xnli_bn.jsonl"
+ ],
+ "hash": "sha256 of whitespace-normalized lowercased premise and hypothesis",
+ "banned_hashes": 6450,
+ "source_rows": 4895,
+ "removed_as_used": 2001,
+ "file": "data\\confirm\\xnli_bn_2.jsonl",
+ "sha256": "7a187989636a22b7ee2b200028ebaf236cc7c9e6ab1e7f875cb1d801e80dd212",
+ "label_counts": {
+  "entailment": 334,
+  "neutral": 333,
+  "contradiction": 333
+ },
+ "overlap_with_used": 0,
+ "duplicate_hashes_within": 0
+}

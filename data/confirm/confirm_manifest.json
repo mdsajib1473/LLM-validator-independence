@@ -1,0 +1,53 @@
+{
+ "seed": 2028,
+ "n": 1000,
+ "labels": [
+  "entailment",
+  "neutral",
+  "contradiction"
+ ],
+ "source": "same source split as data/eval",
+ "disjoint_from": "every item in data/eval and data/dev, all tasks, by sha256 of whitespace-normalized lowercased premise and hypothesis",
+ "banned_hashes": 3450,
+ "tasks": {
+  "mnli_en": {
+   "source_rows": 9815,
+   "removed_as_used": 1000,
+   "file": "data\\confirm\\mnli_en.jsonl",
+   "sha256": "27a73a36253d501deaeaad9cdbbc6c88ce4c8e1deb320d082c9c15ac375a20ea",
+   "label_counts": {
+    "entailment": 334,
+    "neutral": 333,
+    "contradiction": 333
+   },
+   "overlap_with_eval_or_dev": 0,
+   "duplicate_hashes_within": 0
+  },
+  "snli_en": {
+   "source_rows": 9824,
+   "removed_as_used": 1000,
+   "file": "data\\confirm\\snli_en.jsonl",
+   "sha256": "41a441b02e2a55f326810498fe43942a86c1c5f60ce11ee2e0d12b874f8fc4f4",
+   "label_counts": {
+    "entailment": 334,
+    "neutral": 333,
+    "contradiction": 333
+   },
+   "overlap_with_eval_or_dev": 0,
+   "duplicate_hashes_within": 0
+  },
+  "xnli_bn": {
+   "source_rows": 4895,
+   "removed_as_used": 1001,
+   "file": "data\\confirm\\xnli_bn.jsonl",
+   "sha256": "970f3023579d5bef066af1d599eb243e6e9ddb5e72f7b147044df464eab2c151",
+   "label_counts": {
+    "contradiction": 333,
+    "neutral": 333,
+    "entailment": 334
+   },
+   "overlap_with_eval_or_dev": 0,
+   "duplicate_hashes_within": 0
+  }
+ }
+}

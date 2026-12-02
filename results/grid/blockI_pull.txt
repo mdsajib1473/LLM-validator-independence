@@ -1,0 +1,2 @@
+{"status":"success"} phi4:14b
+{"status":"success"} gemma3:12b

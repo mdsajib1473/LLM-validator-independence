@@ -1,0 +1,742 @@
+{
+ "qwen2.5-7b-q4": {
+  "model": "qwen2.5-7b-q4",
+  "gguf_add_bos_token": false,
+  "bos_text": "<|endoftext|>",
+  "bos_id": 151643,
+  "items": [
+   {
+    "tokenize_add_special_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "tokenize_plain_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "n_add_special": 128,
+    "n_plain": 128,
+    "llamacpp_string_prompt_n": 128,
+    "llamacpp_string_top": {
+     "A": 0.0,
+     "B": -19.664,
+     "C": -22.865,
+     "D": -25.235,
+     "E": -27.724
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "A": 0.0,
+     "B": -19.523,
+     "C": -22.792,
+     "D": -24.71,
+     "А": -27.034
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "A": 0.0,
+     "B": -19.664,
+     "C": -22.865,
+     "D": -25.235,
+     "E": -27.724
+    },
+    "string_equals_with_bos": false,
+    "string_equals_without_bos": true,
+    "ollama_prompt_eval_count": 128,
+    "ollama_top": {
+     "A": 0,
+     "B": -20.214,
+     "C": -23.102,
+     "D": -25.805,
+     "E": -28.089
+    },
+    "ollama_max_abs_diff_vs_with_bos": 1.0949999999999989,
+    "ollama_max_abs_diff_vs_without_bos": 0.5700000000000003
+   },
+   {
+    "tokenize_add_special_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "tokenize_plain_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "n_add_special": 127,
+    "n_plain": 127,
+    "llamacpp_string_prompt_n": 127,
+    "llamacpp_string_top": {
+     "A": -0.0,
+     "B": -7.874,
+     "C": -19.791,
+     "D": -24.75,
+     "E": -25.842
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "A": -0.0,
+     "B": -7.615,
+     "C": -19.623,
+     "D": -24.555,
+     "E": -25.727
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "A": -0.0,
+     "B": -7.874,
+     "C": -19.791,
+     "D": -24.75,
+     "E": -25.842
+    },
+    "string_equals_with_bos": false,
+    "string_equals_without_bos": true,
+    "ollama_prompt_eval_count": 127,
+    "ollama_top": {
+     "A": -0.0,
+     "B": -8.438,
+     "C": -20.06,
+     "D": -24.924,
+     "E": -26.374
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.8230000000000004,
+    "ollama_max_abs_diff_vs_without_bos": 0.564000000000001
+   },
+   {
+    "tokenize_add_special_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "tokenize_plain_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "n_add_special": 116,
+    "n_plain": 116,
+    "llamacpp_string_prompt_n": 116,
+    "llamacpp_string_top": {
+     "B": 0.0,
+     "C": -18.555,
+     "A": -20.495,
+     "D": -24.234,
+     "N": -24.79
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "B": 0.0,
+     "C": -18.967,
+     "A": -21.348,
+     "D": -24.568,
+     "*B": -24.684
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": 0.0,
+     "C": -18.555,
+     "A": -20.495,
+     "D": -24.234,
+     "N": -24.79
+    },
+    "string_equals_with_bos": false,
+    "string_equals_without_bos": true,
+    "ollama_prompt_eval_count": 116,
+    "ollama_top": {
+     "B": 0,
+     "C": -18.1,
+     "A": -19.828,
+     "D": -24.171,
+     "N": -25.033
+    },
+    "ollama_max_abs_diff_vs_with_bos": 1.5199999999999996,
+    "ollama_max_abs_diff_vs_without_bos": 0.6670000000000016
+   }
+  ],
+  "bos_present_llamacpp": false,
+  "bos_present_ollama": false
+ },
+ "qwen2.5-14b-q4": {
+  "model": "qwen2.5-14b-q4",
+  "gguf_add_bos_token": false,
+  "bos_text": "<|endoftext|>",
+  "bos_id": 151643,
+  "items": [
+   {
+    "tokenize_add_special_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "tokenize_plain_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "n_add_special": 128,
+    "n_plain": 128,
+    "llamacpp_string_prompt_n": 128,
+    "llamacpp_string_top": {
+     "A": 0.0,
+     "Ａ": -24.913,
+     "А": -30.188,
+     "Given": -30.567,
+     "B": -30.632
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "A": 0.0,
+     "Given": -20.795,
+     "Ａ": -21.475,
+     "The": -23.161,
+     "Based": -23.346
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "A": 0.0,
+     "Ａ": -24.913,
+     "А": -30.188,
+     "Given": -30.567,
+     "B": -30.632
+    },
+    "string_equals_with_bos": false,
+    "string_equals_without_bos": true,
+    "ollama_prompt_eval_count": 128,
+    "ollama_top": {
+     "A": 0,
+     "Ａ": -24.708,
+     "А": -29.95,
+     "Based": -30.546,
+     "Given": -30.638
+    },
+    "ollama_max_abs_diff_vs_with_bos": 9.843,
+    "ollama_max_abs_diff_vs_without_bos": 0.23799999999999955
+   },
+   {
+    "tokenize_add_special_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "tokenize_plain_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "n_add_special": 127,
+    "n_plain": 127,
+    "llamacpp_string_prompt_n": 127,
+    "llamacpp_string_top": {
+     "B": -0.0,
+     "A": -13.755,
+     "C": -16.59,
+     "Ｂ": -20.259,
+     "Based": -20.704
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "B": -0.0,
+     "A": -14.317,
+     "C": -15.768,
+     "Based": -16.181,
+     "Given": -16.489
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": -0.0,
+     "A": -13.755,
+     "C": -16.59,
+     "Ｂ": -20.259,
+     "Based": -20.704
+    },
+    "string_equals_with_bos": false,
+    "string_equals_without_bos": true,
+    "ollama_prompt_eval_count": 127,
+    "ollama_top": {
+     "B": -0.0,
+     "A": -13.498,
+     "C": -15.752,
+     "Ｂ": -20.564,
+     "Based": -20.855
+    },
+    "ollama_max_abs_diff_vs_with_bos": 4.6739999999999995,
+    "ollama_max_abs_diff_vs_without_bos": 0.8379999999999992
+   },
+   {
+    "tokenize_add_special_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "tokenize_plain_first": [
+     151644,
+     "<|im_start|>"
+    ],
+    "n_add_special": 116,
+    "n_plain": 116,
+    "llamacpp_string_prompt_n": 116,
+    "llamacpp_string_top": {
+     "B": 0.0,
+     "C": -20.557,
+     "Ｂ": -20.793,
+     "The": -23.65,
+     "Based": -23.743
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "B": 0.0,
+     "C": -17.481,
+     "Given": -19.289,
+     "The": -19.492,
+     "Considering": -19.538
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": 0.0,
+     "C": -20.557,
+     "Ｂ": -20.793,
+     "The": -23.65,
+     "Based": -23.743
+    },
+    "string_equals_with_bos": false,
+    "string_equals_without_bos": true,
+    "ollama_prompt_eval_count": 116,
+    "ollama_top": {
+     "B": 0,
+     "C": -20.114,
+     "Ｂ": -21.088,
+     "The": -23.603,
+     "Based": -23.882
+    },
+    "ollama_max_abs_diff_vs_with_bos": 4.111000000000001,
+    "ollama_max_abs_diff_vs_without_bos": 0.44299999999999784
+   }
+  ],
+  "bos_present_llamacpp": false,
+  "bos_present_ollama": false
+ },
+ "llama3.1-8b-q4": {
+  "model": "llama3.1-8b-q4",
+  "gguf_add_bos_token": null,
+  "bos_text": "<|begin_of_text|>",
+  "bos_id": 128000,
+  "items": [
+   {
+    "tokenize_add_special_first": [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    "tokenize_plain_first": [
+     128006,
+     "<|start_header_id|>"
+    ],
+    "n_add_special": 134,
+    "n_plain": 133,
+    "llamacpp_string_prompt_n": 134,
+    "llamacpp_string_top": {
+     "A": -0.009,
+     "B": -4.846,
+     "The": -6.757,
+     "Answer": -8.199,
+     "C": -9.22
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "A": -0.009,
+     "B": -4.846,
+     "The": -6.757,
+     "Answer": -8.199,
+     "C": -9.22
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "A": -0.001,
+     "B": -7.247,
+     "The": -8.246,
+     "Answer": -8.743,
+     "C": -11.699
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 134,
+    "ollama_top": {
+     "A": -0.008,
+     "B": -4.873,
+     "The": -7.515,
+     "Answer": -8.742,
+     "C": -9.316
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.758,
+    "ollama_max_abs_diff_vs_without_bos": 2.382999999999999
+   },
+   {
+    "tokenize_add_special_first": [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    "tokenize_plain_first": [
+     128006,
+     "<|start_header_id|>"
+    ],
+    "n_add_special": 133,
+    "n_plain": 132,
+    "llamacpp_string_prompt_n": 133,
+    "llamacpp_string_top": {
+     "A": -0.646,
+     "B": -0.782,
+     "The": -4.331,
+     "C": -5.46,
+     "Answer": -8.487
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "A": -0.646,
+     "B": -0.782,
+     "The": -4.331,
+     "C": -5.46,
+     "Answer": -8.487
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": -0.524,
+     "A": -0.911,
+     "The": -5.779,
+     "C": -6.319,
+     "Neutral": -8.412
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 133,
+    "ollama_top": {
+     "B": -0.705,
+     "A": -0.707,
+     "The": -4.849,
+     "C": -5.427,
+     "Answer": -8.9
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.5179999999999998,
+    "ollama_max_abs_diff_vs_without_bos": 0.9299999999999997
+   },
+   {
+    "tokenize_add_special_first": [
+     128000,
+     "<|begin_of_text|>"
+    ],
+    "tokenize_plain_first": [
+     128006,
+     "<|start_header_id|>"
+    ],
+    "n_add_special": 122,
+    "n_plain": 121,
+    "llamacpp_string_prompt_n": 122,
+    "llamacpp_string_top": {
+     "B": -0.163,
+     "A": -2.055,
+     "The": -4.435,
+     "C": -4.634,
+     "Answer": -7.919
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "B": -0.163,
+     "A": -2.055,
+     "The": -4.435,
+     "C": -4.634,
+     "Answer": -7.919
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": -0.069,
+     "A": -2.864,
+     "C": -5.101,
+     "The": -5.857,
+     "Neutral": -8.16
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 122,
+    "ollama_top": {
+     "B": -0.151,
+     "A": -2.106,
+     "C": -4.682,
+     "The": -4.741,
+     "Answer": -8.267
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.34799999999999986,
+    "ollama_max_abs_diff_vs_without_bos": 1.1160000000000005
+   }
+  ],
+  "bos_present_llamacpp": true,
+  "bos_present_ollama": true
+ },
+ "gemma4-e4b-q4": {
+  "model": "gemma4-e4b-q4",
+  "gguf_add_bos_token": true,
+  "bos_text": "<bos>",
+  "bos_id": 2,
+  "items": [
+   {
+    "tokenize_add_special_first": [
+     2,
+     "<bos>"
+    ],
+    "tokenize_plain_first": [
+     105,
+     "<|turn>"
+    ],
+    "n_add_special": 113,
+    "n_plain": 112,
+    "llamacpp_string_prompt_n": 113,
+    "llamacpp_string_top": {
+     "A": -0.475,
+     "B": -0.982,
+     "C": -5.939,
+     "**": -7.409,
+     "The": -10.051
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "A": -0.475,
+     "B": -0.982,
+     "C": -5.939,
+     "**": -7.409,
+     "The": -10.051
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "A": -0.0,
+     "B": -8.754,
+     "C": -10.455,
+     "The": -10.983,
+     "Answer": -12.128
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 113,
+    "ollama_top": {
+     "A": -0.3,
+     "B": -1.361,
+     "C": -6.036,
+     "**": -7.482,
+     "The": -10.089
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.379,
+    "ollama_max_abs_diff_vs_without_bos": 7.393
+   },
+   {
+    "tokenize_add_special_first": [
+     2,
+     "<bos>"
+    ],
+    "tokenize_plain_first": [
+     105,
+     "<|turn>"
+    ],
+    "n_add_special": 110,
+    "n_plain": 109,
+    "llamacpp_string_prompt_n": 110,
+    "llamacpp_string_top": {
+     "B": -0.007,
+     "A": -5.246,
+     "**": -6.233,
+     "The": -9.006,
+     "C": -9.747
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "B": -0.007,
+     "A": -5.246,
+     "**": -6.233,
+     "The": -9.006,
+     "C": -9.747
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": -0.003,
+     "A": -5.848,
+     "**": -11.086,
+     "The": -13.889,
+     "This": -14.177
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 110,
+    "ollama_top": {
+     "B": -0.009,
+     "A": -5.06,
+     "**": -6.105,
+     "The": -9.055,
+     "C": -9.278
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.4689999999999994,
+    "ollama_max_abs_diff_vs_without_bos": 4.981
+   },
+   {
+    "tokenize_add_special_first": [
+     2,
+     "<bos>"
+    ],
+    "tokenize_plain_first": [
+     105,
+     "<|turn>"
+    ],
+    "n_add_special": 100,
+    "n_plain": 99,
+    "llamacpp_string_prompt_n": 100,
+    "llamacpp_string_top": {
+     "B": -0.0,
+     "**": -9.291,
+     "A": -10.613,
+     "<|channel>": -12.386,
+     "C": -12.423
+    },
+    "llamacpp_tokens_with_bos_top": {
+     "B": -0.0,
+     "**": -9.291,
+     "A": -10.613,
+     "<|channel>": -12.386,
+     "C": -12.423
+    },
+    "llamacpp_tokens_without_bos_top": {
+     "B": -0.0,
+     "A": -9.837,
+     "**": -11.289,
+     "C": -12.03,
+     "The": -13.126
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 100,
+    "ollama_top": {
+     "B": -0.0,
+     "**": -9.468,
+     "A": -10.626,
+     "C": -11.948,
+     "The": -12.719
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.47499999999999964,
+    "ollama_max_abs_diff_vs_without_bos": 1.8209999999999997
+   }
+  ],
+  "bos_present_llamacpp": true,
+  "bos_present_ollama": true
+ },
+ "mistral-7b-q4": {
+  "model": "mistral-7b-q4",
+  "gguf_add_bos_token": true,
+  "bos_text": "<s>",
+  "bos_id": 1,
+  "items": [
+   {
+    "tokenize_add_special_first": [
+     1,
+     "<s>"
+    ],
+    "tokenize_plain_first": [
+     3,
+     "[INST]"
+    ],
+    "n_add_special": 121,
+    "n_plain": 120,
+    "llamacpp_string_prompt_n": 121,
+    "llamacpp_string_top": {
+     " A": -0.192,
+     " B": -1.756,
+     " The": -6.194,
+     " Answer": -10.089,
+     " In": -10.403
+    },
+    "llamacpp_tokens_with_bos_top": {
+     " A": -0.192,
+     " B": -1.756,
+     " The": -6.194,
+     " Answer": -10.089,
+     " In": -10.403
+    },
+    "llamacpp_tokens_without_bos_top": {
+     " A": -0.171,
+     " B": -2.014,
+     " The": -4.614,
+     " C": -4.786,
+     " Answer": -6.205
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 121,
+    "ollama_top": {
+     " A": -0.086,
+     " B": -2.521,
+     " The": -6.403,
+     " Answer": -10.576,
+     " In": -10.964
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.7649999999999999,
+    "ollama_max_abs_diff_vs_without_bos": 4.371
+   },
+   {
+    "tokenize_add_special_first": [
+     1,
+     "<s>"
+    ],
+    "tokenize_plain_first": [
+     3,
+     "[INST]"
+    ],
+    "n_add_special": 120,
+    "n_plain": 119,
+    "llamacpp_string_prompt_n": 120,
+    "llamacpp_string_top": {
+     " B": -0.007,
+     " A": -5.101,
+     " The": -7.096,
+     " Based": -8.891,
+     " In": -9.053
+    },
+    "llamacpp_tokens_with_bos_top": {
+     " B": -0.007,
+     " A": -5.101,
+     " The": -7.096,
+     " Based": -8.891,
+     " In": -9.053
+    },
+    "llamacpp_tokens_without_bos_top": {
+     " A": -0.491,
+     " B": -1.062,
+     " C": -3.577,
+     " The": -4.517,
+     " This": -7.084
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 120,
+    "ollama_top": {
+     " B": -0.01,
+     " A": -4.728,
+     " The": -7.043,
+     " Based": -8.354,
+     " In": -8.873
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.5370000000000008,
+    "ollama_max_abs_diff_vs_without_bos": 4.237
+   },
+   {
+    "tokenize_add_special_first": [
+     1,
+     "<s>"
+    ],
+    "tokenize_plain_first": [
+     3,
+     "[INST]"
+    ],
+    "n_add_special": 108,
+    "n_plain": 107,
+    "llamacpp_string_prompt_n": 108,
+    "llamacpp_string_top": {
+     " B": -0.01,
+     " C": -4.81,
+     " In": -7.749,
+     " A": -7.862,
+     " The": -8.54
+    },
+    "llamacpp_tokens_with_bos_top": {
+     " B": -0.01,
+     " C": -4.81,
+     " In": -7.749,
+     " A": -7.862,
+     " The": -8.54
+    },
+    "llamacpp_tokens_without_bos_top": {
+     " B": -0.577,
+     " C": -1.406,
+     " A": -1.707,
+     " The": -4.829,
+     " In": -6.805
+    },
+    "string_equals_with_bos": true,
+    "string_equals_without_bos": false,
+    "ollama_prompt_eval_count": 108,
+    "ollama_top": {
+     " B": -0.009,
+     " C": -4.858,
+     " In": -7.904,
+     " A": -8.208,
+     " The": -8.63
+    },
+    "ollama_max_abs_diff_vs_with_bos": 0.3460000000000001,
+    "ollama_max_abs_diff_vs_without_bos": 6.501
+   }
+  ],
+  "bos_present_llamacpp": true,
+  "bos_present_ollama": true
+ }
+}
