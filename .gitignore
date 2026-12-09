@@ -1,7 +1,7 @@
 .venv/
 tools/
 templates/
-blocksys2027_raw_outputs.zip
+llm-validator-independence_raw_outputs.zip
 *.docx
 paper/
 contracts/node_modules/
